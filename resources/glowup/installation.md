@@ -4,6 +4,8 @@
 
 Place the release folder in your server's resources directory and keep its name **`gs-glowup`**. Start your selected framework, inventory and optional helpers before GlowUp.
 
+To switch an existing installation to the Source Edition, stop GlowUp, back up your configuration and player data, and replace the resource folder with the new `gs-glowup` folder. Merge your settings and restore `storage/data.json` if you use JSON storage. Keep the same SQL database if you use SQL storage. The Source Edition runs the included HTML, CSS and JavaScript directly.
+
 A Qbox example:
 
 ```cfg

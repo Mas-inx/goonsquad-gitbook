@@ -4,7 +4,7 @@ Edit `config.lua` for gameplay settings and `server/config.lua` for webhook URLs
 
 ## Editable Files
 
-The escrow ignore list contains only these Lua files:
+The Source Edition leaves every packaged file editable, including the client and server gameplay modules and the HTML, CSS and JavaScript in `web/`. The escrowed edition leaves these Lua files editable.
 
 | File | Purpose |
 |---|---|
@@ -23,7 +23,7 @@ The escrow ignore list contains only these Lua files:
 | `server/import.lua` | Optional legacy-data conversion |
 | `install/items.lua` | Copyable inventory definitions |
 
-`locales/*.json`, inventory icons and interface assets remain available without Lua escrow entries. Core gameplay logic stays outside the ignore list.
+Language JSON, inventory icons and interface assets are available in both editions.
 
 ---
 

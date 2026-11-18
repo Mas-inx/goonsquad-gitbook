@@ -7,6 +7,22 @@
 
 ## Resources
 
+### GS Sole Lab
+
+- [Overview](resources/sole-lab/overview.md)
+- [Installation](resources/sole-lab/installation.md)
+- [Configuration & Integrations](resources/sole-lab/configuration.md)
+- [Usage](resources/sole-lab/usage.md)
+- [Troubleshooting](resources/sole-lab/troubleshooting.md)
+
+### Sole City Sneaker Store
+
+- [Overview](resources/solecity/overview.md)
+- [Installation](resources/solecity/installation.md)
+- [Configuration & Integration](resources/solecity/configuration.md)
+- [Doors](resources/solecity/doors.md)
+- [Troubleshooting](resources/solecity/troubleshooting.md)
+
 ### LUMA Café, Bar & Lounge
 
 - [Overview](resources/lumacafe/overview.md)

@@ -2,6 +2,22 @@
 
 All notable changes to Goonsquad Studios resources will be documented here.
 
+## GS Sole Lab 1.0.0
+
+- Released the portable sneaker lab with four animated machines and eight craftable colorways.
+- Added thrift restoration, NPC cleaning orders, street sales and pop-up sales.
+- Included ten ranks, daily and weekly goals, six achievements and an earnings leaderboard.
+
+See [GS Sole Lab](resources/sole-lab/overview.md).
+
+## Sole City Sneaker Store 1.0.0
+
+- Released the sneaker boutique with an automatic sliding entrance, sales floor and private office.
+- Added rotating in-store posters and animated blade-sign banners.
+- Included alternate lot collision for installations with SWIRLZ.
+
+See [Sole City Sneaker Store](resources/solecity/overview.md).
+
 ## LUMA Café, Bar & Lounge 1.0.0
 
 - Added the four-level venue, from the ground-floor café to the rooftop bar and pool.

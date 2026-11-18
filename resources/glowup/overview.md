@@ -5,7 +5,7 @@ GS GlowUp gives players a makeup studio career in FiveM. Buy ingredients, deploy
 **Version:** 1.0.0 | **Author:** Goonsquad Studios | **Resource:** `gs-glowup`
 
 {% hint style="info" %}
-The release is prepared for FiveM Asset Escrow. Configuration, product and recipe data, animation presets, framework bridges, persistence and migration adapters, and installation item definitions remain editable. Language JSON and interface assets remain accessible. See [Configuration](configuration.md#editable-files).
+GlowUp is available in an escrowed edition and a Source Edition. The Source Edition ships all Lua and interface source with every packaged file excluded from Asset Escrow. Its bundled Goonsquad Studios Personal Use License sets the terms of use. See [Configuration](configuration.md#editable-files).
 {% endhint %}
 
 ---
@@ -65,7 +65,7 @@ The older inventory adapters depend on the matching framework item APIs. There i
 - Registered items and icons when using an external inventory
 - A writable `storage/` directory when using JSON persistence
 
-No job registration or npm installation is needed. The release includes the built interface. Shop purchases, placement, crafting and selling require `mp_f_freemode_01` by default; this model restriction is configurable. Cosmetic application is disabled by default.
+No job registration or npm installation is needed. The interface runs directly from the included `web/` folder. Shop purchases, placement, crafting and selling require `mp_f_freemode_01` by default; this model restriction is configurable. Cosmetic application is disabled by default.
 
 ## Quick Start
 

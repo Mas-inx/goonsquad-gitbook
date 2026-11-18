@@ -71,7 +71,7 @@ Disable import again after checking the migrated data. An imported mixer must al
 
 Optional application changes native head overlays in `client/studio.lua`, using the product's `look` data. It operates on female/male freemode models and does not call an appearance resource's save API. Reloading a saved look replaces the applied changes.
 
-For persistent cosmetics, provide an appearance integration in your server's own appearance workflow. The core application file is escrowed; the shipped product data controls which native overlays are applied but does not implement persistence. Set `ProductUse.applyLook = false` for animation-only use.
+For persistent cosmetics, provide an appearance integration in your server's own appearance workflow. The shipped product data controls which native overlays are applied. The Source Edition also includes the editable gameplay implementation. Set `ProductUse.applyLook = false` for animation-only use.
 
 ## Locales and Interface Assets
 

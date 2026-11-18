@@ -8,6 +8,8 @@ Prices are listed in USD. Follow the package link for the current checkout price
 
 | Resource | Price | Framework | Links |
 |----------|-------|-----------|---------|
+| [GS Sole Lab](resources/sole-lab/overview.md) | — | Qbox / QBCore / ESX / Standalone | [Installation](resources/sole-lab/installation.md) · [Usage](resources/sole-lab/usage.md) |
+| [Sole City Sneaker Store](resources/solecity/overview.md) | — | Standalone | [Installation](resources/solecity/installation.md) · [Doors](resources/solecity/doors.md) |
 | [LUMA Café, Bar & Lounge](resources/lumacafe/overview.md) | — | Standalone / optional Qbox, QBCore, ESX | [Installation](resources/lumacafe/installation.md) · [Usage](resources/lumacafe/usage.md) |
 | [GS Ice Cream Parlour](resources/icecream-parlour/overview.md) | — | Qbox / QBCore / ESX | [Installation](resources/icecream-parlour/installation.md) · [Usage](resources/icecream-parlour/usage.md) |
 | [GS Nail Salon — Silhouette](resources/silhouette/overview.md) | — | Standalone / optional Qbox, QBCore, ESX | [Installation](resources/silhouette/installation.md) · [Updating](resources/silhouette/updating.md) |
@@ -50,6 +52,10 @@ Prices are listed in USD. Follow the package link for the current checkout price
 - [Discord](https://discord.gg/NbYFkb7QgM)
 
 ## Quick Links
+
+- [GS Sole Lab Installation](resources/sole-lab/installation.md)
+
+- [Sole City Installation](resources/solecity/installation.md)
 
 - [LUMA Installation](resources/lumacafe/installation.md)
 
