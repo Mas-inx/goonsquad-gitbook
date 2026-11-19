@@ -146,7 +146,7 @@ local result = exports['gs-vehicledesigner']:BakeDesignSlot(42, 17)
 
 Valid slots are 1 to 17. Slot 17 is reserved for permanent bakes and is never allocated to a live design.
 
-Export and bake slots are **one-based**; live pool `slotIndex` values and native livery indices are **zero-based**. For example, baked slot 17 is native livery index 16. Bakes and standalone exports currently require a stored PNG render, so animated GIF designs cannot be exported directly. A template reconversion can replace an in-resource bake with transparent slots.
+Export and bake slots are **one-based**. Live pool `slotIndex` values remain zero-based. On generated models, live slot 0 maps to native livery index 1 because native index 0 is reserved for plain paint. For standalone bakes and exports, use the `liveryIndex` in the result to select the saved finish. Bakes and standalone exports currently require a stored PNG render, so animated GIF designs cannot be exported directly. A template reconversion can replace an in-resource bake with transparent slots.
 
 ### `ListExportPacks()`
 
@@ -311,11 +311,9 @@ Do not call the allocate and release exports directly to manage designs. Publish
 | `gsvd_rebuild_pool` | `command.gsvd_rebuild_pool` |
 | `gsvd_pool_status` | `command.gsvd_pool_status` |
 | `gsvd_expand` | `command.gsvd_expand` |
-| `gsvd_fill_slots` | `command.gsvd_fill_slots`; development only |
 | `gsvd:exportpack` | `command.gsvd:exportpack` and admin status, or the server console |
 | `gsvd:bakeslot` | `command.gsvd:bakeslot` and admin status, or the server console |
 | `gsvd:exportlist` | `command.gsvd:exportlist` and admin status, or the server console |
-| `gsvd_whoami` | Server console only |
 | Configured Tebex grant command | Console, or `gsvd.tebex` in game |
 
 ---

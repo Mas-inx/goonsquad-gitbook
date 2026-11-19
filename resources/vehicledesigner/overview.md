@@ -2,7 +2,7 @@
 
 GS Vehicle Designer is an in-game vehicle livery studio for FiveM. Players pick a vehicle from the server's pool, paint a custom finish directly onto a live 3D model or on a flat UV canvas, and print the result as an inventory item that fits the livery to a real vehicle.
 
-These pages document version **0.1.0**.
+These pages document version **1.0.2**. See [Updating to 1.0.2](updating.md) for the changes and upgrade steps.
 
 **Price:** $55.00 | [Buy on Tebex](https://store.goonsquadstudios.com/package/7654694)
 

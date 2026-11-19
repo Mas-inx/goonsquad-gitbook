@@ -87,12 +87,6 @@ A player has full access when any of these is true: `allowEveryone` is on, they 
 
 Admin status comes from the `adminAce`, and as a fallback from the global `command` ACE, which txAdmin's *Full Permissions* and classic admin setups already grant.
 
-Verify how the resource sees a player from the server console:
-
-```text
-gsvd_whoami <serverId>
-```
-
 ---
 
 ## Designer Stations

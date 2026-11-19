@@ -28,7 +28,7 @@ The nails use addon collections `mp_f_gs_nails` and `mp_m_gs_nails` on component
 
 ## Target, Management and Interior
 
-`ox_target` is required for chairs, kiosks, duty and management points. `ox_lib` handles prompts, notifications, keybinds and callbacks. The optional boss-menu resource is `qbx_management` for Qbox, `qb-management` for QBCore, or `esx_society` for ESX. Start it and its dependencies before GS Nails, or disable the boss target. See [Installation](installation.md) for ESX job and society setup.
+Chairs, kiosks, duty and management points use `ox_target` or `qb-target`. `Config.Target = 'auto'` prefers `ox_target` when both providers are available at startup. Set `'qb'` or `'ox'` to choose directly. `ox_lib` still handles prompts, notifications, keybinds and callbacks. The optional boss-menu resource is `qbx_management` for Qbox, `qb-management` for QBCore, or `esx_society` for ESX. Start it and its dependencies before GS Nails, or disable the boss target. See [Installation](installation.md) for ESX job and society setup.
 
 The salon map is separate. The default station positions were built for the Silhouette nail salon interior. Manicure clips, gesture clips and brush prop are included in `stream/anim/`; the salon building/furniture map is not. Measure new seats, origins, target points and cameras when relocating.
 
@@ -36,18 +36,14 @@ The salon map is separate. The default station positions were built for the Silh
 
 Database storage is the default and needs no host account. To enable another provider:
 
-```lua
--- config.lua
-Config.Media.provider = 'fivemanage' -- or 'discord'
+Set `Config.Media.provider` to `'fivemanage'` or `'discord'`. Add the matching convar to `server.cfg`.
 
--- server/credentials.lua
-Credentials = {
-    FiveManageApiKey = 'YOUR_API_KEY',
-    DiscordWebhookUrl = '',
-}
+```cfg
+set gs_nails_fivemanage_api_key ""
+set gs_nails_discord_webhook_url ""
 ```
 
-For Discord, set the provider to `discord`, leave the API key empty and put your webhook URL in `DiscordWebhookUrl`. Never put credentials in shared configuration. The shipped credential fields are blank.
+Use the convar for your configured provider and set it before `ensure gs_nails`. Use the server-only `set` directive for credentials. Defaults are blank.
 
 The finished image and imported layer pictures can be hosted; small thumbnails remain in SQL. Failed uploads stay in database storage. Existing inline designs can migrate to the chosen provider when used. Discord uploads store the webhook message id so signed attachment links can be refreshed; keep the same webhook available for those messages. Changing providers does not erase old designs, but deleting an old host/webhook can make its hosted files unavailable.
 

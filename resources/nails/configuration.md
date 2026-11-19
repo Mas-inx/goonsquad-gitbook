@@ -1,12 +1,13 @@
 # Configuration
 
-Edit `config.lua` for locations, limits, prices, presentation and language. Restart after changing shared configuration. Keep secrets in `server/credentials.lua`, which is server-only.
+Edit `config.lua` for locations, limits, prices, presentation and language. Restart after changing shared configuration. Set image-host credentials through the [server convars](integrations.md#hosted-images).
 
 ## Access and Job
 
 | Setting | Default | Purpose |
 |---|---|---|
 | `Framework` | `auto` | Detect the framework, or choose `qbox`, `qb`, `esx` |
+| `Target` | `auto` | Use the available interaction provider. Choose `ox` or `qb` to select one explicitly. |
 | `JobName` | `nailsalon` | Staff job identifier |
 | `AutoRegisterJob` | `true` | Register configured job at start |
 | `JobDefinition` | Four grades | Label, duty policy, wages and boss flags |

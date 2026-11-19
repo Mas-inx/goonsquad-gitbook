@@ -1,12 +1,12 @@
-# Updating an Existing Installation
+# Updating to 1.0.2
 
-This refreshed build keeps version **1.0.0** and adds QBCore and ESX Legacy support alongside Qbox.
+Version 1.0.2 adds qb-target support for customer chairs, technician stools, kiosks, duty and management points. Target entries register when the selected provider becomes available and are rebuilt when it restarts.
 
 1. Back up the resource, `gs_nails_designs`, framework character metadata and any server resource KVP used by older ESX builds.
-2. Stop GS Nails and replace the runtime files with the latest portal-delivered package. Keep the resource name `gs_nails`.
-3. Merge your settings into the new `config.lua`. It adds `Config.Framework` and the `skinchanger:modelLoaded` appearance event. Preserve locations, job definitions, metadata keys, media settings and enabled gender packs.
-4. Restore private credentials in `server/credentials.lua`. Review custom bridge changes against all three current bridges; include the new `shared/bridge.lua`.
-5. Start the core and required dependencies first. Follow [Installation](installation.md) for ESX job/society setup if applicable.
-6. Test staff/customer sessions, accepted and declined payments, saved designs, reconnect and character switch, appearance reloads, duty, management and gestures.
+2. Stop GS Nails and replace the runtime files. Keep the resource name `gs_nails`.
+3. Merge your settings into the new `config.lua`. Preserve locations, job definitions, metadata keys, media settings and enabled gender packs. Keep the updated `client/bridge.lua` when switching providers.
+4. Start the core, database, `ox_lib` and selected target resource before `gs_nails`. Set `Config.Target = 'qb'` for qb-target, `'ox'` for ox_target, or `'auto'` to prefer ox_target when both are running at startup.
+5. If you use hosted media, put your existing credentials in the [server convars](integrations.md#hosted-images) before starting the updated resource. Keep backups of externally hosted designs.
+6. Check customer and technician targets, duty, management and kiosks. Run a complete appointment including preview, cash or card payment, and reconnect.
 
-Keep the shipped catalog, templates, both metadata files, finished streamed packs and production UI together. Customers do not rebuild assets. Changing frameworks requires a deliberate migration of character identifiers and metadata; keeping the same framework and metadata key preserves existing selections.
+Keep the supplied catalog, templates, both apparel metadata files, streamed packs and production UI together. Keep the same framework and metadata key to retain existing design ownership and worn selections.

@@ -2,7 +2,7 @@
 
 ## Resource Does Not Start
 
-Check that `oxmysql`, `ox_lib`, `ox_target` and your chosen core (`qbx_core`, `qb-core` or `es_extended`) are started, OneSync is enabled, and the server supports Node 22. Keep the resource named `gs_nails`. Use the portal-delivered asset associated with your server account for an escrowed purchase.
+Check that `oxmysql`, `ox_lib`, your chosen target provider and your chosen core (`qbx_core`, `qb-core` or `es_extended`) are started, OneSync is enabled, and the server supports Node 22. Keep the resource named `gs_nails`. Use the portal-delivered asset associated with your server account for an escrowed purchase.
 
 ## No Catalog or Nails
 
@@ -19,6 +19,10 @@ The default stations expect the separate Silhouette nail salon interior. Check t
 Check the active job name/grade, optional duty requirement and worker-chair reservation. A worker must use their station while the customer is seated in its armchair. A customer using **Design Nails** reserves the chair for self-design and is not available for a technician session until leaving.
 
 If automatic job registration is disabled, define the job in your framework before assigning it. Check console output for job-registration failures. Inspect-only gestures do not grant technician access.
+
+## Salon Interactions Are Missing
+
+Check that `Config.Target` matches the target provider you have started. Set `'qb'` for `qb-target` or `'ox'` for `ox_target`. If both are active, choose the one players use to interact. A missing-provider message in F8 means no configured provider was detected at startup.
 
 ## Boss Menu or Duty Target
 
@@ -54,7 +58,7 @@ J and O are default gesture keys. Existing players can have saved bindings; chan
 
 ## Support
 
-Provide version 1.0.0, server/framework versions, relevant console/F8 errors, configured interior/gender pack and clear reproduction steps. Remove credentials from anything shared. See [Support & Discord](../../support.md).
+Provide the installed GS Nails version, server/framework versions, relevant console/F8 errors, configured interior/gender pack and clear reproduction steps. Remove credentials from anything shared. See [Support & Discord](../../support.md).
 
 ## Wrong Framework or Missing Saved Nails
 

@@ -201,12 +201,10 @@ Slot 17 is reserved for these permanent bakes, which is why 16 live slots remain
 | `/vehicledesigner`, `/gsvd` | Open the studio | Player |
 | `/gsvd_claim_designer [package]` | Claim the next or named Tebex pass | Player |
 | `gsvd_tebex_grant <package> <target> <transaction>` | Grant a configured Tebex pass | Console, or `gsvd.tebex` in game |
-| `gsvd_whoami <serverId>` | Print how the designer sees a player's permissions | Server console only |
 | `gsvd_rescan` | Rescan vehicle templates | Restricted command ACE |
 | `gsvd_rebuild_pool` | Rescan and rebuild the vehicle pool | Restricted command ACE |
 | `gsvd_pool_status` | Print per-model slot occupancy | Restricted command ACE |
 | `gsvd_expand <model>` | Force-mint the next series clone | Restricted command ACE |
-| `gsvd_fill_slots <model>` | Occupy every slot for a model; development only | Restricted command ACE |
 | `gsvd:exportpack <designId> [slot] [new\|update]` | Build a standalone livery pack | Admin or console |
 | `gsvd:bakeslot <designId> <slot>` | Bake a design into this resource's stream | Admin or console |
 | `gsvd:exportlist` | List existing export packs | Admin or console |

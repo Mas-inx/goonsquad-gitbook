@@ -2,6 +2,22 @@
 
 All notable changes to Goonsquad Studios resources will be documented here.
 
+## GS Nails 1.0.2
+
+- Added qb-target support for seating, salon work, kiosks, duty and management.
+- Added an explicit target selector and restored existing interactions when the active provider restarts.
+
+See [Updating GS Nails](resources/nails/updating.md).
+
+## GS Vehicle Designer 1.0.2
+
+- Improved reliability for large design, image and version transfers.
+- Added preview and conversion support for paint on linked tuning assemblies. Generated packs preserve tuning choices while remapping conflicting mod kit IDs.
+- Separated live finishes from the plain-paint index and corrected texture binding for series clones.
+- Kept compatible imports deployable when a new vehicle has no convertible paint geometry. Extended active rebuilds while conversion is making progress.
+
+See [Updating GS Vehicle Designer](resources/vehicledesigner/updating.md).
+
 ## GS Sole Lab 1.0.0
 
 - Released the portable sneaker lab with four animated machines and eight craftable colorways.

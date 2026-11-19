@@ -65,11 +65,13 @@ Nothing is written back into `vehicle_templates/`. Your source files are left un
 
 ## How Conversion Works
 
-Every paint material on the vehicle (`vehicle_paint1` through `vehicle_paint4`) is converted so it can carry a livery texture, injecting a UV1 channel where the mesh lacks one. Seventeen native livery slots are registered and shipped fully transparent, so an unpainted spawn shows plain paint.
+Every paint material on the vehicle (`vehicle_paint1` through `vehicle_paint4`) is converted so it can carry a livery texture, injecting a UV1 channel where the mesh lacks one. Generated models reserve native livery index **0** for plain paint. The 16 live finishes use native indices **1–16**.
 
 All faces are projected into one **fixed semantic layout** — left, right, top, underbody, front, and rear regions that are identical on every vehicle. This is what makes a design's placement predictable: a stripe drawn across the door of one car lands in the same part of the canvas on every other car.
 
-UV0 and all other vertex data are preserved byte-for-byte and validated after conversion. A vehicle whose paint shaders cannot be converted is reported per-model rather than failing silently.
+UV0 and all other vertex data are preserved byte-for-byte and validated after conversion. Models that carry their paint geometry in a linked tuning assembly can use that assembly for conversion and the Studio preview. Equip the corresponding tuning option on the vehicle to display its finish in game.
+
+A newly imported model with zero convertible paint geometry is reported and skipped so compatible models can deploy. Failures affecting deployed models preserve the existing pack.
 
 ---
 
@@ -108,7 +110,7 @@ gsvd_pool_status
 
 When a vehicle **and** every existing clone of it are fully occupied, the next rebuild automatically provisions a **series clone**: a fresh spawnable copy named `<model>_2`, then `_3`, and so on, each with its own 16 live slots.
 
-Clones are cheap to produce. The converted YFTs are reused byte-for-byte, only the YTD slots and two meta files are regenerated, and the clone references the base vehicle's kits, lights, and handling so nothing is registered twice.
+Series clones retain the converted geometry and use their own shader texture references and texture dictionary. This lets finishes on a clone render independently from the original model.
 
 A clone is an independent spawn code. Designs published on `viper_2` fit `viper_2` vehicles, not `viper`. In the studio catalog a clone inherits its base label as *"<Label> (Series 2)"*.
 
@@ -132,11 +134,6 @@ All of these are restricted commands. Grant them as shown in [Installation](inst
 | `gsvd_rebuild_pool` | Rescan and run a full materialisation pass |
 | `gsvd_pool_status` | Print per-model slot occupancy and lock state |
 | `gsvd_expand <model>` | Force-mint the next series clone for a model and materialise it |
-| `gsvd_fill_slots <model>` | Mark every slot for a model as occupied, to test the lock flow |
-
-{% hint style="danger" %}
-`gsvd_fill_slots` is a development command. It deliberately exhausts a vehicle's slots and should not be granted on a production server.
-{% endhint %}
 
 ---
 

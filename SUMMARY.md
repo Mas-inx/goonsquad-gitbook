@@ -245,6 +245,7 @@
 ### GS Vehicle Designer
 - [Overview](resources/vehicledesigner/overview.md)
 - [Installation](resources/vehicledesigner/installation.md)
+- [Updating to 1.0.2](resources/vehicledesigner/updating.md)
 - [Adding Vehicles](resources/vehicledesigner/vehicles.md)
 - [Configuration](resources/vehicledesigner/configuration.md)
 - [Usage](resources/vehicledesigner/usage.md)

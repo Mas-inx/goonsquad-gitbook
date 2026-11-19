@@ -150,7 +150,7 @@ AI images need a hosted provider. With `AssetUploadProvider = 'database'` the re
 1. Check F8 and the server console for errors.
 2. If `Designer.requireStation = true`, confirm the player is inside a station's `interactDistance`.
 3. If `Access.allowEveryone = false`, confirm the player has the ACE, a listed job and grade, admin access, or an active pass.
-4. Run `gsvd_whoami <serverId>` from the server console to see exactly how the resource evaluates that player.
+4. Check the player’s assigned ACE, job grade and any active designer pass against your access settings.
 
 ### The studio opens with no vehicle selected
 

@@ -4,7 +4,7 @@
 
 - A FiveM GTA V server with OneSync state awareness and a server build supporting Node 22
 - One supported core: `qbx_core`, `qb-core` or `es_extended`
-- `oxmysql`, `ox_lib` and `ox_target`
+- `oxmysql`, `ox_lib` and one target provider, `ox_target` or `qb-target`
 - A configured database connection with permission to create/alter the designs table
 - Female/male freemode characters; female is enabled by default
 - The Silhouette nail salon map for the default measured stations, or relocated configuration and matching furniture
@@ -24,10 +24,13 @@ ensure ox_lib
 ensure qbx_core
 # For QBCore use qb-core; for ESX use es_extended instead.
 ensure ox_target
+# For qb-target, replace the line above with ensure qb-target.
 # Ensure your nail salon map here.
 # Optional: ensure qbx_management
 ensure gs_nails
 ```
+
+For an explicit target choice, set `Config.Target = 'qb'` for `qb-target` or `Config.Target = 'ox'` for `ox_target`. The default `'auto'` prefers `ox_target` when both are running at startup. See [Updating](updating.md) if you already have GS Nails installed.
 
 The delivered browser assets are already built. Customers do not need Node/npm on their host outside FiveM's bundled server runtime. The packs are prebuilt, so there is no first-start generator or mandatory two-start generation process.
 

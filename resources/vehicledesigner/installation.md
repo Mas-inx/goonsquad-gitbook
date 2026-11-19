@@ -1,6 +1,6 @@
 # Installation
 
-This guide covers a new GS Vehicle Designer installation. The database tables are created and migrated during startup, so an existing installation can keep its data.
+This guide covers a new GS Vehicle Designer installation. The database tables are created and migrated during startup, so an existing installation can keep its data. Existing installations should follow [Updating to 1.0.2](updating.md).
 
 ---
 
@@ -282,7 +282,6 @@ add_ace group.admin command.gsvd:exportlist allow
 add_ace group.admin gs_vehicledesigner.admin allow
 ```
 
-`gsvd_fill_slots` is a development command that marks every slot for a model as occupied. Do not grant it on a production server.
 
 ---
 

@@ -2,7 +2,7 @@
 
 GS Nails brings a working nail salon and a custom nail-art studio to FiveM. Seat customers, preview sets on their hands, create designs with a layered editor and collect cash or bank payments.
 
-**Version:** 1.0.0 | **Author:** Goonsquad Studios | **Resource:** `gs_nails`
+**Version:** 1.0.2 | **Author:** Goonsquad Studios | **Resource:** `gs_nails`
 
 {% hint style="info" %}
 The default five manicure stations are aligned to the separately installed Silhouette nail salon interior near -590, -1134. The interior is not included. Female nails are enabled by default; the included male pack can be enabled in configuration.
@@ -41,7 +41,7 @@ One painted design appears on all ten fingers. Custom slots are shared by people
 | Component | Requirement |
 |---|---|
 | Framework | Qbox / QBCore / ESX Legacy |
-| Target / notifications | `ox_target` / `ox_lib` |
+| Target / notifications | `ox_target` or `qb-target` / `ox_lib` |
 | Database | `oxmysql` and MySQL/MariaDB |
 | Characters | Female/male freemode peds |
 | Boss menu | Optional `qbx_management`, `qb-management` or `esx_society` |
