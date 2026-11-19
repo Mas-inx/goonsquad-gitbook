@@ -6,7 +6,7 @@ GS Vehicle Designer uses three configuration files:
 
 | File | Purpose | Client-readable |
 |---|---|---|
-| `shared/config.lua` | Main resource, access, media, inventory, runtime, station, and queue settings | Yes |
+| `shared/config.lua` | Main resource, access, media, inventory, runtime, station, queue, and native livery settings | Yes |
 | `shared/tebex.lua` | Tebex packages and designer-pass usage rules | Yes |
 | `server/credentials.lua` | FiveManage token and Discord webhook | No |
 
@@ -169,6 +169,12 @@ The converter registers 17 native livery slots per model. Slot 17 is reserved fo
 Publishing claims the first free slot for the model; deleting a design releases it. There is no separate unpublish action. Occupancy combines the database bitmap with every design that still has a slot assigned. Manual database changes or development slot reservations can leave bits occupied.
 
 The studio's vehicle cards show per-model occupancy and mark that model **SLOTS FULL** when its own slots are exhausted. When a model and all its existing clones are full, the next rebuild provisions a **series clone**. See [Adding Vehicles](vehicles.md#series-clones).
+
+---
+
+## Native Liveries
+
+`NativeLiveries` in `shared/config.lua` controls discovery and slot reservation for escrowed vehicle resources. Discovery is enabled by default. Set up `NativeLiveries.vehicles` for each model you want to print for. See [Escrowed Vehicles](vehicles.md#escrowed-vehicles) for the config example and in-game check.
 
 ---
 

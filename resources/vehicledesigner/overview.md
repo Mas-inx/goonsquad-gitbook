@@ -31,7 +31,8 @@ The manifest is configured for FiveM Asset Escrow. Configuration, credentials, i
 
 ### Vehicle Pool
 
-- Drop car packs into `vehicle_templates/` and every model is converted and registered automatically on boot
+- Drop editable car packs into `vehicle_templates/` to convert compatible models automatically on boot
+- Use existing dedicated livery slots on [compatible escrowed vehicles](vehicles.md#escrowed-vehicles)
 - Whole car packs, single vehicle resources, and per-model folders are all accepted and can be mixed
 - Each vehicle is content-signed, so only new or changed templates are reconverted and later restarts are instant
 - Tuning-part YFTs, wheel YDRs, animation YCDs, and shared assets are carried along so packs keep their mods and wheels
@@ -106,7 +107,7 @@ A hosted provider is required for real vehicle renders to appear as inventory it
 - `oxmysql`
 - QBCore, Qbox, ESX, or standalone
 - A supported inventory backend with the `gs_vehicle_livery` item installed
-- At least one vehicle placed in `vehicle_templates/`
+- At least one compatible editable vehicle template or configured escrowed vehicle
 - Optional FiveManage API key or Discord webhook for hosted media and item images
 - Optional `gsvd-ai` companion resource for AI generation
 

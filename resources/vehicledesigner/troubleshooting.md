@@ -36,6 +36,13 @@ The vehicle pool waits for the database migration to finish. If the event never 
 3. Run `gsvd_rescan` and read its summary.
 4. Run `gsvd_pool_status` to see what the resource actually provisioned.
 
+### An escrowed vehicle is missing or cannot print
+
+1. Confirm the original licensed pack is started and the vehicle spawns normally. If you set `NativeLiveries.resources`, include the pack's exact resource name.
+2. Run `gsvd:nativecheck` in the server console and review the model entry and diagnostics in `gsvd-native-compatibility.json`. Resolve any duplicate model or shared texture ownership reported there.
+3. Check the [reserved slot entry](vehicles.md#escrowed-vehicles) under `NativeLiveries.vehicles` and restart the Designer after editing it.
+4. Stand next to the matching networked vehicle and run `gsvd:liverydiag` in F8 to see the available livery counts and whether the texture dictionary is loaded. Confirm the index and texture mapping with the creator, then click **Check compatibility** in the studio.
+
 ### New vehicles do not stream after the first boot
 
 The first boot that converts a vehicle writes the generated files, then prints a restart banner. FiveM only mounts those files on the next start.

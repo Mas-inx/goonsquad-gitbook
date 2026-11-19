@@ -1,8 +1,6 @@
 # Adding Vehicles
 
-GS Vehicle Designer ships with no cars. You supply them, and the resource converts them into livery-capable vehicles automatically.
-
-The whole workflow is: drop vehicle files into `vehicle_templates/`, restart the server, restart once more when the console asks.
+GS Vehicle Designer ships with no cars. For editable vehicles, add them to `vehicle_templates/` and follow the conversion steps below. For purchased packs protected by FiveM Asset Escrow, follow [Escrowed Vehicles](#escrowed-vehicles).
 
 ---
 
@@ -24,7 +22,7 @@ Three layouts are accepted and can be mixed freely in the same folder:
 
 A model is discovered when some `vehicles.meta` in the tree declares it **and** the matching `<model>.yft` plus `<txdName>.ytd` exist somewhere in the tree. The folder depth and organisation do not matter.
 
-Use readable, unencrypted source models. The converter reads and rewrites their binary data; it cannot convert an already-escrowed model. Display-name Lua files are also read during discovery. See [File Layout](configuration.md#file-layout) for the escrow exclusions used when packaging vehicle assets.
+Use readable, unencrypted source models. The converter reads and rewrites their binary data. Display-name Lua files are also read during discovery. See [File Layout](configuration.md#file-layout) for the escrow exclusions used when packaging vehicle assets.
 
 Tuning-part YFTs, wheel YDRs, animation YCDs, `+hi` YTDs, and other shared assets found alongside a model are carried along verbatim, so a pack's cars keep their mods and wheels.
 
@@ -154,6 +152,38 @@ npm run pool:scan
 Install the tool dependencies with `npm ci` before running either command. Both use the same discovery and materialisation code as the server, with no FiveM or database required. Offline rebuilds preserve existing on-disk clones but do not allocate new ones from database occupancy.
 
 Ship `vehicle_templates/` together with the generated `stream/`, `data/`, and `uv_output/` folders if preparing a populated installation. The live boot still scans and synchronizes the database, but skips conversion when signatures match. Keep the original templates available: new slot allocation and future rebuilds depend on them.
+
+---
+
+## Escrowed Vehicles
+
+Vehicle Designer can use a compatible, existing livery slot on an escrowed model. Keep the original licensed pack installed as its own resource, including its `.fxap`, manifest, metadata, and streamed files. Use `vehicle_templates/` for editable source models only.
+
+1. In `server.cfg`, put `ensure my_purchased_pack` before `ensure gs-vehicledesigner`. Replace `my_purchased_pack` with the pack's actual resource name.
+2. Run `gsvd:nativecheck` from the server console. Open `gsvd-native-compatibility.json` in the Vehicle Designer resource folder and find the car by spawn name. The report lists candidate textures and suggests a livery method. Confirm the actual slot-to-texture mapping with the vehicle creator. A name like `mycar_sign_3` alone is insufficient to determine the slot index.
+3. In `shared/config.lua`, leave `NativeLiveries.enabled` set to `true`. Inside the existing `NativeLiveries.vehicles` table, add an entry for the vehicle. Replace the example spawn name, resource, method, index, and texture name with the values for your car.
+
+   ```lua
+   ['mycar'] = {
+       resource = 'my_purchased_pack',
+       reserved = true,
+       liveryMethod = 'livery', -- use 'mod48' for a slot in mod slot 48
+       slots = {
+           { liveryIndex = 2, textureTxn = 'mycar_sign_3' },
+       },
+       -- guide = 'templates/mycar.png', -- optional creator UV guide, relative to the pack
+   },
+   ```
+
+   `liveryIndex` is the zero-based index in the chosen livery channel. `textureTxn` is the livery texture's name inside the source texture dictionary. Leave `NativeLiveries.resources = {}` to discover started packs that declare vehicle metadata, or set it to a list of resource names to limit the scan.
+
+4. Restart `gs-vehicledesigner`. Stand next to a spawned, networked vehicle of the matching model, select that model in the studio, and click **Check compatibility**. A successful check enables printing for that model. Test-fit a design to verify how it looks on the vehicle.
+
+Reserve only slots dedicated to the Designer. A replacement affects every vehicle using that dictionary and texture, so keep default liveries and textures shared with other models out of the reservation. You can add more dedicated slots, but keep the order and mapping of slots already used for printed designs. If the model has no compatible spare slot, ask its creator to provide a dedicated slot or editable source files for conversion.
+
+Use **UV Layout** with the creator's matching UV guide. A 3D preview requires a matching editable model supplied through the optional `previewModel` setting.
+
+For a missing model or a failed compatibility check, see [Escrowed vehicle troubleshooting](troubleshooting.md#an-escrowed-vehicle-is-missing-or-cannot-print).
 
 ---
 

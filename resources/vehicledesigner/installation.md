@@ -121,7 +121,7 @@ If you change `Inventory.itemName` in `shared/config.lua`, update the item name 
 
 ## 4. Add Your Vehicles
 
-The resource ships with no cars. Drop vehicle files into `vehicle_templates/` and restart the server; every model is converted and registered automatically.
+The resource ships with no cars. For editable vehicles, drop the files into `vehicle_templates/` and restart the server to convert compatible models. For a purchased escrowed pack, keep it installed separately and follow [Escrowed Vehicles](vehicles.md#escrowed-vehicles) to configure its existing livery slots.
 
 ```text
 gs-vehicledesigner/vehicle_templates/
