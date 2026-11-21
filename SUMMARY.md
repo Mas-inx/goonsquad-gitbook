@@ -32,6 +32,15 @@
 - [API & Integrations](resources/lumacafe/exports.md)
 - [Troubleshooting](resources/lumacafe/troubleshooting.md)
 
+### LUMA Café, Bar & Lounge Job
+
+- [Overview](resources/lumacafe-job/overview.md)
+- [Installation](resources/lumacafe-job/installation.md)
+- [Configuration](resources/lumacafe-job/configuration.md)
+- [Usage](resources/lumacafe-job/usage.md)
+- [API & Integrations](resources/lumacafe-job/exports.md)
+- [Troubleshooting](resources/lumacafe-job/troubleshooting.md)
+
 ### GS Ice Cream Parlour
 
 - [Overview](resources/icecream-parlour/overview.md)

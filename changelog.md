@@ -2,6 +2,14 @@
 
 All notable changes to Goonsquad Studios resources will be documented here.
 
+## LUMA Café, Bar & Lounge Job 1.0.0
+
+- Added café, bar and hookah crafting with counter orders, pickup trays and table service.
+- Added supply ordering, staff storage and a boss laptop for staffing and society finances.
+- Added venue reservations, guest lists, event access and VIP cards.
+
+See [LUMA Café, Bar & Lounge Job](resources/lumacafe-job/overview.md).
+
 ## GS Nails 1.0.2
 
 - Added qb-target support for seating, salon work, kiosks, duty and management.

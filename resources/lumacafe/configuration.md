@@ -1,6 +1,6 @@
 # Configuration
 
-Edit `lift/config.lua` and restart `gs-lumacafe` after making changes. `lift/client/bridge.lua` is also editable for custom target and notification adapters.
+Edit `lift/config.lua` and restart `gs-lumacafe` after making changes. `lift/client/bridge.lua` is also editable for custom target and notification adapters. These two Lua files remain editable under Asset Escrow.
 
 | Setting | Default | What it controls |
 |---|---|---|

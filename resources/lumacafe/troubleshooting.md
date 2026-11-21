@@ -20,6 +20,6 @@ Verify that both HTML files and the local logo are still under `lift/web/` and t
 
 The files in `stream/site/` replace base-game assets around the venue. If you see overlapping geometry, occlusion problems or incorrect collision, check for another map that streams files for the same area. Disable the conflicting map or reconcile the affected assets before running both.
 
-The rooftop pool loads a water table on each client. A map that also replaces the water table can overwrite it, and stopping LUMA resets the table to the game default. Coordinate the water data if both maps need custom water.
+The rooftop pool loads a water table on each client. A map that also replaces the water table can overwrite it, and stopping LUMA after it loads the table resets the table to the game default. Coordinate the water data if both maps need custom water.
 
 If your own furniture or job props disappear on the lot, set `Config.HidePlacedObjects = false` and restart the resource. Built-in street-clutter cleanup still applies.

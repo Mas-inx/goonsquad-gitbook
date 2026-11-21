@@ -13,6 +13,6 @@ LUMA is a four-level venue with a café and bar, private lounge, event floor, an
 | Storage | No database |
 | Commands | None |
 
-The map provides spaces for roleplay and a working lift. Café sales, staff jobs and door locks are configured through your server's gameplay resources.
+The map provides spaces for roleplay and a working lift. Café sales, staff jobs and door locks are configured through your server's gameplay resources. The [LUMA Café, Bar & Lounge Job](../lumacafe-job/overview.md) adds these gameplay systems to the venue.
 
 Start with [Installation](installation.md), then use [Configuration](configuration.md) to set up your preferred interactions and floor access.

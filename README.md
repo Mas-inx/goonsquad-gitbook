@@ -11,6 +11,7 @@ Prices are listed in USD. Follow the package link for the current checkout price
 | [GS Sole Lab](resources/sole-lab/overview.md) | — | Qbox / QBCore / ESX / Standalone | [Installation](resources/sole-lab/installation.md) · [Usage](resources/sole-lab/usage.md) |
 | [Sole City Sneaker Store](resources/solecity/overview.md) | — | Standalone | [Installation](resources/solecity/installation.md) · [Doors](resources/solecity/doors.md) |
 | [LUMA Café, Bar & Lounge](resources/lumacafe/overview.md) | — | Standalone / optional Qbox, QBCore, ESX | [Installation](resources/lumacafe/installation.md) · [Usage](resources/lumacafe/usage.md) |
+| [LUMA Café, Bar & Lounge Job](resources/lumacafe-job/overview.md) | — | Qbox / QBCore / ESX | [Installation](resources/lumacafe-job/installation.md) · [Usage](resources/lumacafe-job/usage.md) |
 | [GS Ice Cream Parlour](resources/icecream-parlour/overview.md) | — | Qbox / QBCore / ESX | [Installation](resources/icecream-parlour/installation.md) · [Usage](resources/icecream-parlour/usage.md) |
 | [GS Nail Salon — Silhouette](resources/silhouette/overview.md) | — | Standalone / optional Qbox, QBCore, ESX | [Installation](resources/silhouette/installation.md) · [Updating](resources/silhouette/updating.md) |
 | [GS Coastline Customs](resources/coastline-customs/overview.md) | — | Standalone | [Installation](resources/coastline-customs/installation.md) · [Doors](resources/coastline-customs/doors.md) |
@@ -58,6 +59,7 @@ Prices are listed in USD. Follow the package link for the current checkout price
 - [Sole City Installation](resources/solecity/installation.md)
 
 - [LUMA Installation](resources/lumacafe/installation.md)
+- [LUMA Job Installation](resources/lumacafe-job/installation.md)
 
 - [GS Ice Cream Parlour Installation](resources/icecream-parlour/installation.md)
 
