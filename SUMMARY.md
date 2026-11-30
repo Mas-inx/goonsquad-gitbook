@@ -7,6 +7,14 @@
 
 ## Resources
 
+### GS Mission Row Police Department
+
+- [Overview](resources/mrpd/overview.md)
+- [Installation](resources/mrpd/installation.md)
+- [Configuration & Integration](resources/mrpd/configuration.md)
+- [Doors](resources/mrpd/doors.md)
+- [Troubleshooting](resources/mrpd/troubleshooting.md)
+
 ### GS Sole Lab
 
 - [Overview](resources/sole-lab/overview.md)

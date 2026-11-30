@@ -8,6 +8,7 @@ Prices are listed in USD. Follow the package link for the current checkout price
 
 | Resource | Price | Framework | Links |
 |----------|-------|-----------|---------|
+| [GS Mission Row Police Department](resources/mrpd/overview.md) | — | Standalone | [Installation](resources/mrpd/installation.md) · [Doors](resources/mrpd/doors.md) |
 | [GS Sole Lab](resources/sole-lab/overview.md) | — | Qbox / QBCore / ESX / Standalone | [Installation](resources/sole-lab/installation.md) · [Usage](resources/sole-lab/usage.md) |
 | [Sole City Sneaker Store](resources/solecity/overview.md) | — | Standalone | [Installation](resources/solecity/installation.md) · [Doors](resources/solecity/doors.md) |
 | [LUMA Café, Bar & Lounge](resources/lumacafe/overview.md) | — | Standalone / optional Qbox, QBCore, ESX | [Installation](resources/lumacafe/installation.md) · [Usage](resources/lumacafe/usage.md) |
@@ -56,6 +57,7 @@ Prices are listed in USD. Follow the package link for the current checkout price
 
 - [GS Sole Lab Installation](resources/sole-lab/installation.md)
 
+- [GS MRPD Installation](resources/mrpd/installation.md)
 - [Sole City Installation](resources/solecity/installation.md)
 
 - [LUMA Installation](resources/lumacafe/installation.md)

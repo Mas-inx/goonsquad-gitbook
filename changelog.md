@@ -2,6 +2,14 @@
 
 All notable changes to Goonsquad Studios resources will be documented here.
 
+## GS Mission Row Police Department 1.0.0
+
+- Released the Mission Row headquarters, SWAT facility and Training Academy.
+- Added the Atlee Street diversion, campus parking, secure yard, helipad and impound lot.
+- Included interior room recovery and placement references for police and door-lock integrations.
+
+See [GS Mission Row Police Department](resources/mrpd/overview.md).
+
 ## LUMA Café, Bar & Lounge Job 1.0.0
 
 - Added café, bar and hookah crafting with counter orders, pickup trays and table service.
