@@ -8,6 +8,7 @@ Prices are listed in USD. Follow the package link for the current checkout price
 
 | Resource | Price | Framework | Links |
 |----------|-------|-----------|---------|
+| [Palm Royale](resources/palmroyale/overview.md) | — | Standalone / ox_lib | [Installation](resources/palmroyale/installation.md) · [Venue & Media](resources/palmroyale/usage.md) |
 | [GS Mission Row Police Department](resources/mrpd/overview.md) | — | Standalone | [Installation](resources/mrpd/installation.md) · [Doors](resources/mrpd/doors.md) |
 | [GS Sole Lab](resources/sole-lab/overview.md) | — | Qbox / QBCore / ESX / Standalone | [Installation](resources/sole-lab/installation.md) · [Usage](resources/sole-lab/usage.md) |
 | [Sole City Sneaker Store](resources/solecity/overview.md) | — | Standalone | [Installation](resources/solecity/installation.md) · [Doors](resources/solecity/doors.md) |
@@ -57,6 +58,7 @@ Prices are listed in USD. Follow the package link for the current checkout price
 
 - [GS Sole Lab Installation](resources/sole-lab/installation.md)
 
+- [Palm Royale Installation](resources/palmroyale/installation.md)
 - [GS MRPD Installation](resources/mrpd/installation.md)
 - [Sole City Installation](resources/solecity/installation.md)
 

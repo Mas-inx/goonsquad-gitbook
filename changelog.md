@@ -2,6 +2,14 @@
 
 All notable changes to Goonsquad Studios resources will be documented here.
 
+## Palm Royale 1.0.0
+
+- Released the Del Perro nightclub exterior, pool, rooftop terrace and three-level interior.
+- Included four lift stops, synchronized DJ and room media, and guest-operated curtains.
+- Added the rooftop Diamond Blossom sculpture with animated petals and lighting.
+
+See [Palm Royale](resources/palmroyale/overview.md).
+
 ## GS Mission Row Police Department 1.0.0
 
 - Released the Mission Row headquarters, SWAT facility and Training Academy.

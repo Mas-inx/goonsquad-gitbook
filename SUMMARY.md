@@ -7,6 +7,14 @@
 
 ## Resources
 
+### Palm Royale
+
+- [Overview](resources/palmroyale/overview.md)
+- [Installation](resources/palmroyale/installation.md)
+- [Configuration & Integration](resources/palmroyale/configuration.md)
+- [Venue & Media](resources/palmroyale/usage.md)
+- [Troubleshooting](resources/palmroyale/troubleshooting.md)
+
 ### GS Mission Row Police Department
 
 - [Overview](resources/mrpd/overview.md)
