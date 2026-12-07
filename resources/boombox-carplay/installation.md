@@ -28,9 +28,11 @@ Requirements: a current FiveM server artifact (the manifest uses `lua54`). No fr
 2. Set permissions, destinations and screen/vehicle preferences in [Configuration](configuration.md).
 3. As an administrator, place a speaker with `/boombox`, confirm its placement preview, open its library and play **Neon Drive**.
 4. Test `/gsbc doctor` in game and `gsbc doctor` in the server console.
-5. Verify two players, item returns, fitted screens, restart recovery and your actual audio hosts before launch.
+5. Play a track from your audio host with two players. Check that playback stays in sync and that walls and closed vehicles muffle the sound.
+6. Check the carry animation, fitted screen alignment, item returns and refunds. Try returning an item with a full inventory. If you use vehicle keys, routing buckets or multiple characters per player, check that access follows those settings.
+7. Restart the resource and confirm that saved playlists and queues reload.
 
-The optional `npwd_gs_boombox` app is a separate ZIP. Install it only when using NPWD; see [Phones & QR Remotes](phones.md). Do not install the release’s marketing or verification folders as resources.
+The optional `npwd_gs_boombox` app is a separate ZIP for servers using NPWD. See [Phones & QR Remotes](phones.md) for setup.
 
 ## Asset Escrow
 
@@ -46,4 +48,4 @@ The manifest leaves only these Lua files open:
 | `shared/phoneapps.lua` | In-game phone app adapters |
 | `shared/messages.lua` | Lua notifications and refusal wording |
 
-The other Lua files are prepared for Cfx portal escrow processing. NUI production assets are required at runtime; web source, dependencies, development tools and saved player data are excluded.
+Keep the bundled NUI assets in the resource so the interface can load.

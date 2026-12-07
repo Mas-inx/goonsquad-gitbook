@@ -11,7 +11,7 @@ ensure gs_mrpd
 
 5. Restart the server, reconnect, and navigate to the **Mission Row Police Department** blip or use your existing admin tools to visit **vector3(459.0, -948.0, 29.6)**.
 
-There are no framework, database or build dependencies for the map. The release was playtested on FiveM Legacy game build 3258.
+There are no framework, database or build dependencies for the map. The map runs on FiveM Legacy game build 3258.
 
 ## Check the installation
 

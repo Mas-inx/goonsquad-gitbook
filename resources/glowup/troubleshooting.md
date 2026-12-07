@@ -88,4 +88,4 @@ Set the appropriate URL in `server/config.lua` and restart. Empty channels are d
 
 Missing WebP item art falls back to `inventory/<item>.png`, then a monogram. Keep those PNGs in the resource even after copying icons into an external inventory. Check client caching after replacing images or translations.
 
-The release ships its built HTML/CSS/JavaScript. Developers should work from the original source checkout when changing the interface and rebuild the release assets. This workspace review does not replace a live FiveM test of coordinates, animation timing, models, framework APIs and networked NPC behaviour.
+The package includes the compiled interface. Interface changes require a rebuild from source. If you change locations, models or animations, check placement and timing in FiveM.

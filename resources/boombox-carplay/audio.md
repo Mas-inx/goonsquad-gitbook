@@ -34,4 +34,4 @@ pasted links off with `directUrls = false`.
 
 **Wording.** Lua notifications are editable in `shared/messages.lua`. Browser labels are part of the compiled UI and are not provided as editable browser source in this release.
 
-Sound itself cannot be tested outside the game. What was tested is in [Release Verification](troubleshooting.md#release-verification).
+Test your audio links in FiveM using the steps in [Inventory and First Use](installation.md#inventory-and-first-use).

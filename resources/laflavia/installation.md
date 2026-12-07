@@ -74,4 +74,4 @@ Default ESX inventory cannot open the shared storage stash: set `Storage.Enabled
 7. Test a cancellation/refund, staff hiring and a society deposit/withdrawal.
 8. Restart and confirm open orders and the society balance remain intact.
 
-Use [Troubleshooting](troubleshooting.md) if a check fails. The portal-processed download also needs this live-server verification before customer distribution.
+Use [Troubleshooting](troubleshooting.md) if a check fails.

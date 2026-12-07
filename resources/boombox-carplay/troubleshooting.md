@@ -22,9 +22,3 @@ not PASS has a `fix:` line under it.
 | No lyrics for a song | LRCLIB has none for that title / artist / length; YouTube titles are cleaned before the search, but some still do not match |
 
 Every line this resource prints starts with `[gsbc]`.
-
-## Release Verification
-
-The release includes a verification report beside the runtime ZIP. Automated checks run the real Lua in a simulator and production pages in a browser; they do not reproduce the GTA renderer, real inventory/phone deployments or audible in-game output.
-
-Before publishing, follow [Installation](installation.md) on a real FiveM server. Check two real clients, actual audio hosts, wall/cabin muffling, screen orientation, carry animation, inventory capacity/refunds, vehicle keys, routing buckets, framework character changes and restart recovery. The publisher’s full checklist is kept beside the ZIP in `verification/IN-GAME-CHECKLIST.md`; test documentation is excluded from the installable resource. Cfx portal encryption and an entitlement test happen after local packaging.

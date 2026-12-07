@@ -22,11 +22,11 @@ Stop the resource during a maintenance window and back up its complete folder, `
 - Camera cleanup also removes handles waiting for the release transition to finish.
 - NUI venue actions and selection callbacks check directory state and current access. Integrated server actions still need their own server-side permission/payment checks.
 - An empty live venue update clears the previous quote.
-- The delivery contains minified runtime JS/CSS and retained font/icon notices. The streamed map, navigation and scenario assets are unchanged.
+- The interface includes font and icon notices. The update uses the same streamed map, navigation and scenario assets.
 
 ## In-game verification
 
-Check the map/navmesh/traffic/scenarios on build 3258; open/close the receptionist UI, cancel it during the opening delay, change venues and status overrides, and restart during a camera transition. Test ox_target or qb-target, configured character access, your custom action integrations, opening hours and waypoint arrival. With two players, confirm each gets a local receptionist/UI and shared status changes update both directories.
+On build 3258, visit the salon and check that the map loads and that pedestrians and traffic move normally. Open and close the receptionist directory using your configured target resource and confirm the normal camera returns. Check access rules, venue actions, opening hours and GPS waypoints. With two players, confirm each can open the directory and see shared status updates.
 
 The directory is an information/integration panel. It does not create mechanic/beauty jobs, charge payments, lock map doors or provide physical building access restrictions.
 

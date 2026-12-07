@@ -73,7 +73,7 @@ See [API & Exports](exports.md) and [Tebex Integration](tebex.md).
 7. Test a real server-granted limited session and an existing Tebex entitlement; reopening must preserve remaining uses.
 8. Confirm locale text, nearby-player texture visibility and console stability on the processed portal build.
 
-The removed development commands are not part of the update. The remaining administrative deletion, rescan and rebuild commands are ACE-restricted. See [Usage](usage.md#commands).
+Administrative deletion, rescan and rebuild commands require ACE permissions. See [Usage](usage.md#commands).
 
 ## Runtime Confirmation in This Build
 

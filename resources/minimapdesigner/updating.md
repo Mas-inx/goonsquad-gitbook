@@ -36,7 +36,7 @@ Changing storage backends does not migrate the full catalog. Keep the current ba
 - Saves/publishes report persistence failures; failed saves and edits made during a save remain dirty.
 - Rename/duplicate refuses existing destinations and checks persistence before deleting the source.
 - Path-, polygon- and heal-only designs now trigger automatic imagery baking.
-- Empty legacy Lua tables are normalized in the editor, and browser sample projects are excluded from the production UI.
+- The editor normalizes empty Lua tables from older designs.
 - Companion upload request ids are scoped per player, unfinished requests are bounded and generation exceptions free the queue slot.
 
 ## In-Game Verification
@@ -49,6 +49,6 @@ Changing storage backends does not migrate the full catalog. Keep the current ba
 6. Restart/rejoin and confirm the preserved published pointer loads the expected sheet.
 7. If installed, test the companion with a real configured provider and two authorized users.
 
-The bundled renderer's required license/credits are retained. Goonsquad Studios confirmed separate commercial permission during preparation of this update; retain that permission with your distribution records.
+The bundle includes the renderer's license and credits. Goonsquad Studios has separate commercial permission for the bundled renderer.
 
 See [Configuration](configuration.md), [Usage](usage.md) and [Troubleshooting](troubleshooting.md).

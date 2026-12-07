@@ -80,7 +80,6 @@ See [LUMA Café, Bar & Lounge](resources/lumacafe/overview.md).
 
 - Added pending shared-account invitations with Accept and Decline actions. Access starts only after the invitee accepts.
 - Moved the PIN pepper and logging credentials to server-only config and kept webhook overrides out of client sync.
-- Removed demo commands and sample data from the production build.
 
 See [GS Banking updating](resources/banking/installation.md#updating-from-100).
 
@@ -104,8 +103,8 @@ See [Boombox + CarPlay inventory setup](resources/boombox-carplay/inventory.md).
 
 - Prepared the three-location parlour job with four machines, orders/trays, supplies, boss management and per-job society accounts.
 - Blocked purchases before order/account restoration, guarded tray transfers during settlement and queued failed packing/deposit rollback credits for retry.
-- Honored explicit ESX operation failures, removed the machine hash-preview helper, bundled the local font and minified runtime UI.
-- Added 24 explicit Lua escrow exceptions and nine technical documentation pages.
+- The parlour respects failure responses from ESX and loads its font locally.
+- Twenty-four Lua files remain editable under Asset Escrow.
 
 See [GS Ice Cream Parlour](resources/icecream-parlour/overview.md).
 
@@ -113,7 +112,7 @@ See [GS Ice Cream Parlour](resources/icecream-parlour/overview.md).
 
 - Prepared the salon map and receptionist directory update with the original gs_nailsalon scenario path and build 3258 requirement.
 - Cancelled delayed opening on close, cleaned pending camera releases on stop and checked current directory access before actions.
-- Narrowed escrow exceptions to config, access and target adapters; minified runtime UI and retained font/icon notices.
+- The configuration, access adapter and target adapter remain editable under Asset Escrow.
 - Added installation, update, configuration, usage, integration and troubleshooting documentation.
 
 See [GS Nail Salon — Silhouette](resources/silhouette/overview.md).
@@ -122,7 +121,7 @@ See [GS Nail Salon — Silhouette](resources/silhouette/overview.md).
 
 - Added standalone map installation and integration documentation under the public resource name gs_coastlinecustoms.
 - Documented nine custom door models, vanilla-object hides, local effects, ambient-pedestrian handling and room visibility.
-- Prepared the runtime-only map package with a single editable Lua hide-list exception and no commands.
+- The Lua hide list remains editable under Asset Escrow.
 
 See [GS Coastline Customs](resources/coastline-customs/overview.md).
 
@@ -130,8 +129,8 @@ See [GS Coastline Customs](resources/coastline-customs/overview.md).
 
 - Added portable custom speakers, fitted car screens, shared queues, radio, linked playback and phone controls.
 - Added dashboard maps, vehicle features, real-phone pairing and guest queue QR codes.
-- Prepared production UI and optional NPWD app packages, seven explicit Lua escrow exceptions and clean default configuration.
-- Removed the public screen-test command, isolated saved simulator fixtures and corrected failed inventory transaction/refund handling.
+- Includes the prebuilt interface and an optional NPWD app. Seven Lua files remain editable under Asset Escrow.
+- Fixed inventory transaction and refund handling.
 
 See [GS Boombox + CarPlay](resources/boombox-carplay/overview.md).
 
@@ -139,7 +138,7 @@ See [GS Boombox + CarPlay](resources/boombox-carplay/overview.md).
 
 - Match uncovered atlas, satellite and custom-pack imagery to the base map’s median edge sea colour.
 - Fill the live radar/pause-map area beyond the tile grid with the themed sea colour, beneath map tiles and Cayo cells.
-- Rebuilt the production UI and refreshed runtime-only packages, update guidance and configuration documentation.
+- Update the designer and its browser interface together.
 
 See [Minimap Designer updating](resources/minimapdesigner/updating.md).
 
@@ -148,7 +147,7 @@ See [Minimap Designer updating](resources/minimapdesigner/updating.md).
 - Updated the resource and UI package version to 1.0.1 and rebuilt the production interface.
 - Retained confirmed save/publish results, destination protection, empty-table migration and path/polygon/heal-only baking.
 - Corrected the map-renderer diagnostic to refer to the bundled renderer and streamed-asset conflicts.
-- Refreshed the runtime-only main/AI packages, six explicit Lua escrow exceptions, update guide and versioned marketing artwork.
+- Six Lua files remain editable under Asset Escrow.
 
 See [Minimap Designer updating](resources/minimapdesigner/updating.md).
 
@@ -156,30 +155,29 @@ See [Minimap Designer updating](resources/minimapdesigner/updating.md).
 
 - Added height/body-shape controls, live/manual preview, comparison ghost, orbit camera, ruler, presets, profiles and six languages.
 - Supports standalone, Qbox, QBCore and ESX, JSON persistence and optional SQL storage.
-- Prepared two Lua escrow exceptions, removed the public debug command and excluded saved test characters.
+- `config.lua` and `shared/framework.lua` remain editable under Asset Escrow.
 - Tightened finite values, profile access, lifecycle hooks, same-bucket hit validation and failed storage retries.
 
 See [GS ScaleMenu](resources/scalemenu/overview.md).
 
 ## ClothDesigner 1.5.0 and Minimap Designer 0.2.0 — Update Packages
 
-- Kept the existing version numbers and refreshed production UI/server bundles and runtime-only packages.
-- Verified ClothDesigner access, apparel allocation, equipping/rollback, transfer handling, inventory metadata, image caching, runtime binding and localization.
+- The update keeps the existing version numbers.
 - Fixed Minimap save/publish acknowledgements, protected rename/duplicate destinations, storage failure handling and path/polygon/heal-only baking.
-- Removed Minimap browser samples, narrowed its escrow exceptions to six explicit Lua files and blanked release access lists/credentials.
-- Added a Minimap update guide preserving sheets, the active pointer, custom maps, completed exports and integrations; refreshed ClothDesigner runtime confirmation docs.
+- Minimap Designer ships with empty access lists and API keys. Six Lua files remain editable under Asset Escrow.
+- When updating Minimap Designer, preserve saved sheets, the active map selection, custom maps, completed exports and integration settings.
 
 See [ClothDesigner updating](resources/clothdesigner/updating.md) and [Minimap Designer updating](resources/minimapdesigner/updating.md).
 
 ## GS Nails 1.0.0
 
 - Refreshed the release with automatic/explicit Qbox, QBCore and ESX Legacy selection, framework-specific job/duty/boss integration and per-character legacy metadata storage.
-- Added the shared editable bridge, skin reload support and update instructions; checked failed metadata clearing and character lifecycle handling.
+- Added the shared editable bridge, skin reload support and update instructions.
 
 - Added five paired manicure stations, six nail shapes, 18 presets per gender and a layered custom nail studio.
 - Added personal/salon design libraries, paid technician sessions, optional self-application, image-host integrations and inspect/show gestures.
 - Prepared prebuilt female/male packs, five explicit Lua escrow exceptions and a production UI/server bundle.
-- Removed development commands and browser mocks, disabled debug defaults and blanked release credentials.
+- Debug logging is off by default.
 - Tightened charge/token/distance validation, slot checks, failed-payment rollback, layer JSON and public-image downloads; handled empty new-install libraries.
 
 See [GS Nails](resources/nails/overview.md) for installation, configuration, usage and integrations.
@@ -189,7 +187,7 @@ See [GS Nails](resources/nails/overview.md) for installation, configuration, usa
 - Added hands-on 3D drink preparation, twelve recipes, quality metadata, bottle-volume consumption and an animated ice-machine workflow.
 - Added four customer tablets, paid orders/trays, staff order monitor, public TV, 25 supply-shop entries, pickup/courier delivery and shared storage.
 - Added four job grades, hiring/grade management, a SQL society account and lift floor access integration.
-- Prepared 27 explicit Lua escrow exceptions, removed seven development commands and browser previews, and built production UI assets.
+- The package includes the built browser interface. Twenty-seven Lua files remain editable under Asset Escrow.
 - Tightened finite quantities, overlapping transactions, pickup hooks, metadata capability and failed reward/payout rollback; preserved offline refunds and corrected Qbox staff membership handling.
 - Disabled automatic legacy balance import for the new release.
 
@@ -201,7 +199,7 @@ See [GS La Flavia](resources/laflavia/overview.md) for installation, configurati
 - Documented public access, five prints per six-hour character window, default approval and nine editable languages.
 - Added an update guide that preserves existing designs, entitlements, generated apparel and private integration settings.
 - Required server authorization for limited-pass grants so clients cannot create or reset allowances.
-- Removed development commands, disabled debug mode, rebuilt the UI and bundled/minified the server pipeline for the runtime-only package.
+- Debug logging is off by default.
 - Narrowed Lua escrow exceptions and retained the raw YDD template exception required by runtime generation.
 
 See [GS Cloth Designer](resources/clothdesigner/overview.md) and [Updating to 1.5.0](resources/clothdesigner/updating.md).
@@ -249,7 +247,7 @@ See [GS GlowUp](resources/glowup/overview.md) for installation, configuration, g
 - Added ten ranks, five hotspots, daily and weekly challenges, ten achievements, lifetime stats and an earnings leaderboard.
 - Added Qbox, QBCore, ESX and standalone bridges, supported external inventories and an internal metadata inventory.
 - Added SQL or JSON persistence, SQL/hosted image storage, optional role access and activity feeds, and five languages.
-- Prepared the release with Lua configuration and integration adapters open under Asset Escrow; removed the temporary forced-theft recording command, its unused outcome override and obsolete command-suggestion cleanup.
+- Lua configuration and integration adapters remain editable under Asset Escrow.
 
 See [GS OnlyShots](resources/onlyshots/overview.md) for installation, configuration, gameplay and integration documentation.
 
@@ -368,9 +366,6 @@ See [GS OnlyShots](resources/onlyshots/overview.md) for installation, configurat
 - Reduced pants flicker with prebinding and a targeted component-cache fallback.
 
 ## [Unreleased]
-
-### ClothDesigner
-- Documentation and release-candidate validation
 
 ### DarkMet
 - Initial release

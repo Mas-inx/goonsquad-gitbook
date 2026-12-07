@@ -106,4 +106,4 @@ The studio opens straight into FLY mode. Tap **Alt** to bring up the cursor, ope
 
 ## Previewing the Interface Outside the Game
 
-`web/index.html` opens in a normal browser with mock data for interface preview. The `scripts/` folder contains dev-only Node helpers (a Lua parse gate, a static server, and an NUI smoke test). They are not used in game and are safe to delete from a production install.
+Open `web/index.html` in a browser to preview the interface with sample data. You can omit `scripts/` from the server install.

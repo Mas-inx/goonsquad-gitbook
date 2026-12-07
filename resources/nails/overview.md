@@ -49,7 +49,7 @@ One painted design appears on all ten fingers. Custom slots are shared by people
 
 `Config.Framework = 'auto'` selects a running core in this order: Qbox, QBCore, ESX. If none is running, detection falls back to an installed core. Start your chosen framework before GS Nails; set `qbox`, `qb` or `esx` explicitly when multiple cores are installed. A supported framework is required.
 
-The release contains finished streamed packs and production browser assets. No npm installation, runtime asset generation or raw nail templates are needed. Five explicit Lua files remain editable for configuration and integration; the other Lua files are prepared for Cfx portal processing.
+The included streamed packs and browser assets are ready to use. No npm installation, runtime asset generation or raw nail templates are needed. Five Lua files remain editable for configuration and integration under Asset Escrow.
 
 ## Quick Start
 

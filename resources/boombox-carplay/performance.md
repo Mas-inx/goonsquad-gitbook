@@ -3,7 +3,7 @@
 Design rules: nobody streams what they cannot hear; nothing runs per frame unless something is
 being drawn; the server does arithmetic, never polling of clients.
 
-**Client (Lua)** - measured in the simulator, asserted by tests:
+**Client (Lua)**
 
 | Situation | Work |
 |---|---|
@@ -31,4 +31,4 @@ once per `flushSeconds` (20 s), and only when something other than a playback po
 **Network** - a play / pause / seek is one small event per listener in range. No audio travels
 through your server: each client fetches the stream itself.
 
-These are code and simulator budgets, not measured in-game resmon results. Actual frame time depends on hardware, visible screens, browser decoding and nearby sources. Test your intended player counts in FiveM. Keep `maxVoices`, `maxVisualizers` and other-screen limits conservative.
+Use FiveM's resource monitor to measure frame time with your expected player count. Frame time depends on hardware, visible screens, browser decoding and nearby sources. Keep `maxVoices`, `maxVisualizers` and other-screen limits conservative.

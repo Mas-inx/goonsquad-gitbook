@@ -42,4 +42,4 @@ Use two clients. Change height/body shape, verify the other player sees it, reco
 
 ## Asset Escrow
 
-The manifest has two explicit Lua exceptions: `config.lua` and `shared/framework.lua`. These keep configuration and framework integration editable if the seller processes the free package through Cfx Asset Escrow. The local release is not portal encrypted. Browser assets and locales remain runtime files; the SQL schema is included for optional installation.
+`config.lua` and `shared/framework.lua` remain editable under Cfx Asset Escrow. Keep the browser assets and locale files in the resource.

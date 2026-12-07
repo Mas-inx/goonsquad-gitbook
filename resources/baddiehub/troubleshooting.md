@@ -25,6 +25,6 @@ When no starter-pack components are delivered, the claim is released for retry. 
 
 ## Updates and Support
 
-Back up the hub database, configuration, directory files and private secrets. Preserve the resource name and runtime assets. Keep old claim/progress records when updating. Do not distribute the local preparation ZIP directly: upload to Cfx Portal, let it encrypt protected Lua, then distribute the processed asset through Tebex. NUI runtime files remain readable/minified because [Asset Escrow does not cover NUI](https://docs.fivem.net/docs/server-manual/asset-escrow/).
+Back up the hub database, configuration, directory files and private secrets. Preserve the resource name and runtime assets. Keep old claim/progress records when updating. Browser assets ship minified and remain readable. See the [Cfx Asset Escrow guide](https://docs.fivem.net/docs/server-manual/asset-escrow/).
 
 For support, provide version, framework, inventory, garage/key integrations, relevant console errors and reproduction steps. Redact tokens, webhook URLs and player identifiers. Temporarily enable `Config.Debug` for diagnosis and disable it afterwards. Live tests on your actual FiveM setup remain necessary for garage, inventory and multiplayer behavior.

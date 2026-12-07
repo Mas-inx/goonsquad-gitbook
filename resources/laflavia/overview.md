@@ -55,7 +55,7 @@ The Qbox combination normally uses ox_inventory. Framework fallback inventories 
 - The La Flavia map and lift for the default rooftop and Boss Office setup, or correctly relocated configuration
 - A writable/persistent resource KVP store and SQL database
 
-The release is prepared for Asset Escrow. Its 27 explicit Lua configuration and integration files remain editable. Runtime scripts and custom streamed models can be processed through the Cfx portal; browser code ships as production assets. No npm installation is required.
+Under Asset Escrow, 27 Lua configuration and integration files remain editable. Runtime scripts and supported streamed models can be protected. The package includes the built browser interface. No npm installation is required.
 
 ## Quick Start
 

@@ -64,4 +64,4 @@ Enable the male pack explicitly before testing male customers. Verify that the i
 
 The editable Lua files are `config.lua`, `shared/bridge.lua`, `client/bridge.lua`, `server/bridge.lua` and `server/credentials.lua`. Raw nail models, the asset generator, web source and development tools are absent from the release. Finished stream files are used directly and are not parsed by a runtime generator.
 
-For the seller, upload the prepared ZIP and wait for Cfx processing before distributing the portal-delivered asset. Lua and supported models are processed by Asset Escrow; NUI and JavaScript are outside its supported encryption formats. See the [official Cfx Asset Escrow guide](https://docs.fivem.net/docs/server-manual/asset-escrow/).
+Asset Escrow protects Lua and supported models. NUI and JavaScript files remain readable. See the [Cfx Asset Escrow guide](https://docs.fivem.net/docs/server-manual/asset-escrow/).

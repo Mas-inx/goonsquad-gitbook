@@ -89,4 +89,4 @@ Buy/use a speaker item, aim its placement and confirm it. Open it using the targ
 
 For cars, F7 opens the interface even without a physical screen. A mounted screen adds the world display. With `availability = 'installed'`, a kit or a screen with `fitsSystem = true` enables the full system; other vehicles receive only the configured restricted apps.
 
-Administrative actions remain protected by `gsbc.admin`. There is no public screen-test command in this release.
+Administrative actions require `gsbc.admin`.

@@ -54,7 +54,7 @@ The default quota is five successful prints per character in a shared six-hour w
 
 ### No silhouettes appear
 
-After portal processing, confirm `cloth_templates/**/*.ydd` is still excluded from escrow. The generator requires raw, readable template bytes.
+Check that `cloth_templates/**/*.ydd` is readable. The garment generator reads those templates directly, so keep them outside Asset Escrow.
 
 - Confirm templates are under `cloth_templates/<gender>/<category>/`.
 - Confirm the gender and category names match configured folders.
