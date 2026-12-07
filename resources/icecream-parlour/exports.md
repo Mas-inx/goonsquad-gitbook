@@ -38,4 +38,4 @@ These describe the current client's interaction state.
 | gs_icecream:server:orderClosed | orderId, reason |
 | gs_icecream:server:suppliesOrdered | supply order copy |
 
-These are local server integration notifications. The internal callback protocol is not a documented public mutation API. No public/test commands are registered.
+These are local server integration notifications. The internal callback protocol is not a documented public mutation API.

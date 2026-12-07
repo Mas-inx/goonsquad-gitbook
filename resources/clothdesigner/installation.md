@@ -253,6 +253,6 @@ See [Troubleshooting](troubleshooting.md) if any step fails.
 
 The customer package contains prebuilt NUI and a bundled server script. No npm install or UI build is required. Keep the resource name `gs-clothdesigner`. Configure language through `Config.Locale` and edit `locales/*.json`.
 
-The open Lua files are `shared/config.lua`, `shared/tebex.lua`, `server/credentials.lua`, the client/server framework adapters, `client/notify.lua`, `client/zones.lua`, `server/inventory.lua`, and the six Lua item definitions under `install/`. Core Lua is processed by the Cfx portal.
+The open Lua files are `shared/config.lua`, `shared/tebex.lua`, `server/credentials.lua`, the client/server framework adapters, `client/notify.lua`, `client/zones.lua`, `server/inventory.lua`, and the six Lua item definitions under `install/`. Core Lua files are protected by Asset Escrow.
 
 `cloth_templates/**/*.ydd` must also stay outside encryption: discovery and apparel generation read and patch their raw bytes. Removing that exception breaks the generator. JSON catalogs and companion YTDs remain editable; they are outside the currently supported escrow file types. The portal does not encrypt the NUI or server JavaScript; they ship as production bundles.

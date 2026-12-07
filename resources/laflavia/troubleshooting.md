@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Temporarily enable `Config.Debug`, reproduce once and capture complete server/F8 logs. Return it to false after diagnosis. The release includes no development or position-printing commands.
+Temporarily enable `Config.Debug`, reproduce once and capture complete server/F8 logs. Return it to false after diagnosis.
 
 ## Resource Will Not Start
 

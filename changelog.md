@@ -113,14 +113,13 @@ See [GS Ice Cream Parlour](resources/icecream-parlour/overview.md).
 - Prepared the salon map and receptionist directory update with the original gs_nailsalon scenario path and build 3258 requirement.
 - Cancelled delayed opening on close, cleaned pending camera releases on stop and checked current directory access before actions.
 - The configuration, access adapter and target adapter remain editable under Asset Escrow.
-- Added installation, update, configuration, usage, integration and troubleshooting documentation.
 
 See [GS Nail Salon — Silhouette](resources/silhouette/overview.md).
 
 ## GS Coastline Customs 1.0.0
 
-- Added standalone map installation and integration documentation under the public resource name gs_coastlinecustoms.
-- Documented nine custom door models, vanilla-object hides, local effects, ambient-pedestrian handling and room visibility.
+- Install the standalone map as `gs_coastlinecustoms`.
+- Includes nine custom door models, vanilla-object hides, local effects, ambient pedestrian cleanup and room visibility handling.
 - The Lua hide list remains editable under Asset Escrow.
 
 See [GS Coastline Customs](resources/coastline-customs/overview.md).
@@ -144,7 +143,7 @@ See [Minimap Designer updating](resources/minimapdesigner/updating.md).
 
 ## GS Minimap Designer 1.0.1
 
-- Updated the resource and UI package version to 1.0.1 and rebuilt the production interface.
+- Install the matching 1.0.1 resource and interface files together.
 - Retained confirmed save/publish results, destination protection, empty-table migration and path/polygon/heal-only baking.
 - Corrected the map-renderer diagnostic to refer to the bundled renderer and streamed-asset conflicts.
 - Six Lua files remain editable under Asset Escrow.
@@ -176,7 +175,7 @@ See [ClothDesigner updating](resources/clothdesigner/updating.md) and [Minimap D
 
 - Added five paired manicure stations, six nail shapes, 18 presets per gender and a layered custom nail studio.
 - Added personal/salon design libraries, paid technician sessions, optional self-application, image-host integrations and inspect/show gestures.
-- Prepared prebuilt female/male packs, five explicit Lua escrow exceptions and a production UI/server bundle.
+- Includes prebuilt female and male nail packs and the compiled interface. Five Lua files remain editable under Asset Escrow.
 - Debug logging is off by default.
 - Tightened charge/token/distance validation, slot checks, failed-payment rollback, layer JSON and public-image downloads; handled empty new-install libraries.
 
@@ -195,8 +194,7 @@ See [GS La Flavia](resources/laflavia/overview.md) for installation, configurati
 
 ## GS Cloth Designer 1.5.0
 
-- Updated installation, configuration, usage, Tebex, exports and troubleshooting documentation for the current runtime.
-- Documented public access, five prints per six-hour character window, default approval and nine editable languages.
+- The default setup allows public access, gives each character five prints per six hours and requires print approval. Nine editable language catalogs are included.
 - Added an update guide that preserves existing designs, entitlements, generated apparel and private integration settings.
 - Required server authorization for limited-pass grants so clients cannot create or reset allowances.
 - Debug logging is off by default.
@@ -209,7 +207,7 @@ See [GS Cloth Designer](resources/clothdesigner/overview.md) and [Updating to 1.
 - Added the members lounge, profiles, friendships, persistent chat and private messages.
 - Added starter pack/vehicle claims, ten season rewards, daily/chat XP and two usable items.
 - Added character and Discord-role gates, moderation, blocking, directories, themes and five languages.
-- Prepared nine explicit Lua escrow exceptions and server-only private integration settings.
+- Nine Lua files remain editable under Asset Escrow. Keep private integration settings in the server configuration.
 - Tightened database startup, reward failure handling, claim locks, vehicle identity/position checks and item consumption.
 
 See [GS Baddie Hub](resources/baddiehub/overview.md) for installation, configuration, usage and integrations.
@@ -220,7 +218,7 @@ See [GS Baddie Hub](resources/baddiehub/overview.md) for installation, configura
 - Added five walk-in customer variants, Small/Big BBL requests, upgrades, synchronized patient/surgeon scenes and cinematic treatment cameras.
 - Added ten ranks, daily/weekly goals, six achievements, statistics and an earnings leaderboard.
 - Added framework/inventory bridges, an internal bag, SQL/JSON persistence and five languages.
-- Prepared twelve explicit Lua escrow exceptions and private server-only webhook configuration.
+- Twelve Lua files remain editable under Asset Escrow. Configure webhooks in `server/config.lua`.
 - Set the new standalone wallet to $35,000 so the initial clinic setup is affordable, corrected configurable brand text and tightened patient/proximity validation.
 
 See [GS BellaBody](resources/bellabody/overview.md) for installation, configuration, gameplay and integration documentation.
@@ -233,7 +231,7 @@ See [GS BellaBody](resources/bellabody/overview.md) for installation, configurat
 - Added ten ranks, rotating daily/weekly goals, six achievements, personal statistics and an earnings leaderboard.
 - Added optional cosmetic application with temporary freemode makeup overlays, animation sequences and configurable consumption.
 - Added Qbox, QBCore, ESX and standalone bridges, external inventories, a built-in bag, SQL/JSON persistence and five languages.
-- Prepared Lua-only escrow exceptions for configuration and integration files, moved webhook settings to server-only configuration and disabled legacy import by default.
+- Lua configuration and integration files remain editable under Asset Escrow. Configure webhooks in `server/config.lua`. Legacy import is off by default.
 - Set the new standalone wallet to $25,000 so players can afford the initial studio setup; corrected configurable interface branding and blocked recovery before a theft sale resolves.
 
 See [GS GlowUp](resources/glowup/overview.md) for installation, configuration, gameplay and integration documentation.

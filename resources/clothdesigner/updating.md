@@ -71,12 +71,12 @@ See [API & Exports](exports.md) and [Tebex Integration](tebex.md).
 5. Save a draft, submit a print, approve/reject it with staff, and check the owner's wardrobe and inventory.
 6. Confirm the print quota and your public/job access policy.
 7. Test a real server-granted limited session and an existing Tebex entitlement; reopening must preserve remaining uses.
-8. Confirm locale text, nearby-player texture visibility and console stability on the processed portal build.
+8. On your server, confirm that translations appear and nearby players can see custom clothing textures. Check the console for errors.
 
 Administrative deletion, rescan and rebuild commands require ACE permissions. See [Usage](usage.md#commands).
 
-## Runtime Confirmation in This Build
+## How Equipping Works
 
 The refreshed 1.5.0 build checks texture readiness and native component/prop readback before confirming an equip. Lost confirmation, a character change during loading, invalid collections and database failures return failure and restore the prior confirmed appearance. Nearby-player texture refresh avoids stripping or locally redressing their peds. Keep the updated client, server and DUI page together.
 
-The optional `gscd-ai` companion has its own editable `config.lua` escrow exception and ships separately with blank credentials. Its existing version is preserved.
+The optional `gscd-ai` companion is a separate install. Its `config.lua` remains editable under Asset Escrow and ships with blank credentials.

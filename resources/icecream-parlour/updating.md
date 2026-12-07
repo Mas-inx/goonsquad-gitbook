@@ -10,7 +10,7 @@ This is the **1.0.0 new release**. Keep the resource name `gs-icecream-parlour` 
 6. Assign the first boss of each enabled shop through your framework. Existing job definitions are reused; verify their grades and boss flags.
 7. Test with two players at every enabled shop: craft, order/pay, fill and collect, refund, pickup/delivery, boss money/staff operations and restart persistence.
 
-Twenty-four explicit Lua paths remain editable under escrow. Preserve changes in config/, locales/, bridge/ and the three install Lua snippets; core implementation is protected after portal processing.
+Twenty-four Lua files remain editable under Asset Escrow. Preserve your changes in `config/`, `locales/`, `bridge/` and the three Lua install snippets. The core code stays protected.
 
 KVP state is not shipped in the ZIP. Moving to a different resource name or deleting server KVP storage loses the association with existing orders and pending rollback credits. Renaming a shop job creates a different society account; the old account remains under its original name.
 

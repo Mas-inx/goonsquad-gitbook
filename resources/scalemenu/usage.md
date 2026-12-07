@@ -31,4 +31,4 @@ Settings include language, units, linking, ghost, ruler and smoothing. UI prefer
 | `/setscale <serverId> <heightCm> [weight]` | Set an online player's values, within hard limits |
 | `/resetscale <serverId>` | Restore an online player's normal size |
 
-These require the configured admin ACE or server-console access. No test/debug command is shipped. Values set by trusted admin/server integrations bypass self-service restrictions and optional charges.
+These require the configured admin ACE or server-console access. Values set by trusted admin/server integrations bypass self-service restrictions and optional charges.

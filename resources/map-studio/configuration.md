@@ -133,7 +133,7 @@ gs-map-studio/
 ├── web/      index.html · css/app.css · js/* (vanilla, no build step) · locales/* (6)
 ├── data/     index.json, maps/, autosave/, prefabs/
 ├── exports/  written on export        published/  written on publish
-└── scripts/  dev-only Node helpers (safe to delete)
+└── scripts/  optional for server installs
 ```
 
 The escrowed edition ships the interface as `web/dist/app.js` and `web/dist/app.css` instead of the `js/` and `css/` sources, and has no `scripts/` folder. The language files in `web/locales/` are identical in both editions.

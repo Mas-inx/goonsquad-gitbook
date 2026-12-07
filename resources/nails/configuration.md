@@ -14,7 +14,7 @@ Edit `config.lua` for locations, limits, prices, presentation and language. Rest
 | `RequireOnDuty` | `false` | Require active duty for technician access |
 | `PayWorker` | `true` | Credit the full accepted service amount to the technician in the customer's payment account |
 | `MinCharge / MaxCharge` | `1 / 5000` | Server-validated service charge range |
-| `Debug` | `false` | Additional diagnostics; no development commands are included |
+| `Debug` | `false` | Additional diagnostics |
 
 Service payments do not route to a salon society account. With `PayWorker = false`, service charges are removed from customers without a technician payout. Modify the server bridge if your economy requires separate routing.
 

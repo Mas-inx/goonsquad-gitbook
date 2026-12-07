@@ -16,4 +16,4 @@ The script runs the SWIRLZ parlour at three configurable locations. Each shop ha
 
 The streamed files include machines, moving parts, product props and consumption animation. The building map is not included. Default shop positions are Hawick (-46.3489, -86.1914, 56.79), Mirror Park (1159.46, -298.83, 68.11) and Del Perro (-2006.48, -486.7524, 10.61).
 
-See [Installation](installation.md), [Configuration](configuration.md) and [Usage](usage.md). No public or test commands are registered.
+Use the in-world interactions to play. The resource registers no public commands. See [Installation](installation.md), [Configuration](configuration.md) and [Usage](usage.md).

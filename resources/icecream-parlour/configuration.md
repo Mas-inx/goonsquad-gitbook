@@ -1,6 +1,6 @@
 # Configuration
 
-Twenty-four explicit Lua files stay editable under Asset Escrow: eight config files, two locales, four framework bridges, five inventory bridges, target and notify bridges, and three install snippets. Core recipe/layout/client/server implementation has no broad ignore entries. SQL, icons and instructions remain install assets.
+Twenty-four explicit Lua files stay editable under Asset Escrow: eight config files, two locales, four framework bridges, five inventory bridges, target and notify bridges, and three install snippets. The core recipe, layout, client and server code stays protected. The install files include SQL, icons and instructions.
 
 | File | Settings |
 |---|---|

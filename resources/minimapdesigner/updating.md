@@ -32,7 +32,7 @@ Changing storage backends does not migrate the full catalog. Keep the current ba
 - Version is **1.0.2**, with author **Goonsquad Studios**.
 - Uncovered atlas, satellite and custom-pack tile regions use the median sea colour sampled from that base. The live renderer fills the area beyond the tile grid with the themed sea colour, beneath tiles and Cayo cells.
 - Debug logging is off; normal editor/postal commands remain.
-- The manifest has six explicit Lua-only escrow exceptions. Runtime data/custom YTD maps need no broad ignore entries.
+- Six Lua files remain editable under Asset Escrow. Runtime data and custom YTD maps remain readable.
 - Saves/publishes report persistence failures; failed saves and edits made during a save remain dirty.
 - Rename/duplicate refuses existing destinations and checks persistence before deleting the source.
 - Path-, polygon- and heal-only designs now trigger automatic imagery baking.
