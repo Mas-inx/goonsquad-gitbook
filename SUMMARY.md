@@ -7,6 +7,18 @@
 
 ## Resources
 
+### GS Basketball
+
+- [Overview](resources/basketball/overview.md)
+- [Installation](resources/basketball/installation.md)
+- [Inventory & Items](resources/basketball/inventory.md)
+- [Configuration](resources/basketball/configuration.md)
+- [Gameplay](resources/basketball/usage.md)
+- [Stadium Designer](resources/basketball/designer.md)
+- [Administration](resources/basketball/administration.md)
+- [API & Exports](resources/basketball/exports.md)
+- [Troubleshooting](resources/basketball/troubleshooting.md)
+
 ### Palm Royale
 
 - [Overview](resources/palmroyale/overview.md)

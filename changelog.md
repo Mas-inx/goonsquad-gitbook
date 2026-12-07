@@ -2,6 +2,16 @@
 
 All notable changes to Goonsquad Studios resources will be documented here.
 
+## GS Basketball 1.0.0
+
+- Released solo practice, street and pro matches, NPC teams and a portable hoop.
+- Added player progression, teams, court ownership, ranked seasons and arena presentation.
+- Included a stadium designer, match replays and inventory and framework integrations.
+- Added manual loose-ball pickup, open-lane power dunks, passing and defensive adjustments, and on-court prompts.
+- Added live HUD position and opacity settings, scoring feedback, updated translations and 51 designer thumbnails.
+
+See [GS Basketball](resources/basketball/overview.md).
+
 ## Palm Royale 1.0.0
 
 - Released the Del Perro nightclub exterior, pool, rooftop terrace and three-level interior.
