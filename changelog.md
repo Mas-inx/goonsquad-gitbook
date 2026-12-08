@@ -2,6 +2,14 @@
 
 All notable changes to Goonsquad Studios resources will be documented here.
 
+## GS Mission Row Police Department 1.1.0
+
+- Added paired swing doors at both HQ entrances, the SWAT lobby and the Training Academy lobby.
+- Added proximity controls for garage shutters and sliding gates at the HQ garage, SWAT bays, Academy service dock, secure yard and impound lot.
+- Added an editable door layout, a vehicle automation switch and a door-lock integration guide.
+
+See [GS MRPD installation and upgrade instructions](resources/mrpd/installation.md).
+
 ## GS Basketball 1.0.0
 
 - Released solo practice, street and pro matches, NPC teams and a portable hoop.

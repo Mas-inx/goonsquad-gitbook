@@ -33,6 +33,10 @@ The positions below are waypoints. Use the interaction table for suggested stand
 | Impound spawn | `vector4(467.0, -852.0, 26.0, 270.0)` |
 | Helipad spawn | `vector4(477.0, -900.5, 39.4, 180.0)` |
 
+## Door control
+
+Use `access_layout.lua` for per-door integration or `setr gsmr_automatic_vehicle_doors 0` to hand off all automatic shutters and gates. Relative approach widths and distances apply to the map’s automatic doors. The door list includes models and positions. [Doors](doors.md)
+
 ## Client behavior
 
 Near the campus, the client pins the three custom interiors and recovers missing player or gameplay-camera rooms at verified thresholds. It also keeps ambient pedestrian paths and scenarios out of the campus footprints, courtyard and secure yards. Traffic uses the streamed `nodes464.ynd` replacement.
