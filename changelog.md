@@ -2,6 +2,20 @@
 
 All notable changes to Goonsquad Studios resources will be documented here.
 
+## Verdant Map 1.0.0
+
+- Released the Morningwood dispensary with a retail floor, mezzanine lounge, production basement and landscaped exterior court.
+- Added a two-stop synchronized lift, standalone storefront displays and an automatic handoff to the GS Verdant business script.
+
+See [Verdant Map](resources/verdant-map/overview.md).
+
+## GS Verdant 1.0.0
+
+- Added a dispensary business for the Verdant map with placeable production machines, supply orders, storefront tablets and staff management.
+- Included item definitions, inventory icons and configurable framework, inventory and target adapters.
+
+See [GS Verdant](resources/verdant/overview.md).
+
 ## GS Mission Row Police Department 1.1.0
 
 - Added paired swing doors at both HQ entrances, the SWAT lobby and the Training Academy lobby.

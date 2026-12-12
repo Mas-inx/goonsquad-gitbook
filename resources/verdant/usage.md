@@ -1,0 +1,25 @@
+# Gameplay
+
+## Open the business
+
+1. Open **Supplies** on the staff terminal behind the counter. Order consumables and collect the delivery at the receiving bay. Managers can pay from the business account when that method is enabled.
+2. Buy equipment on the terminal. The basement starts empty by default. Use an equipment item in a valid basement room, rotate with the mouse wheel or **Q/E** and toggle snapping with **G**. Left-click to place. Right-click, **Backspace** or **Esc** cancels.
+3. Interact with a machine to open its live screen. The same interaction menu lets managers move equipment or pack an empty machine back into inventory.
+
+## Produce and sell
+
+| Stage | In-game action |
+|---|---|
+| Grow | Plant a seed at a grow station. Use its live display to check water, nutrients, health, quality and time to harvest. Harvest the finished plant into wet bud. |
+| Dry | Load wet bud into a drying rack, then collect the dried batch. |
+| Cure | Optionally cure dried bud to improve its quality. |
+| Trim | Process dried bud in a trimmer and collect the trimmed batch. |
+| Pack | Select pouches or pre-rolls at the packager. Pouches also consume empty bags. |
+| Stock | Open **Stock** at the staff terminal and transfer finished products to store inventory. Configured quality tiers adjust their prices. |
+| Sell | Customers choose products at a self-service tablet and check out with cash or at the card reader. The menu screens show the current storefront assortment. |
+
+The office boss menu handles staff, hiring offers, grades and business finances. Customers can use the VIP curtain interactions independently of the shop.
+
+## Roll and smoke
+
+Use rolling papers with a filter and a pouch. You need a grinder by default. Follow the on-screen rolling steps. Use a joint or pre-roll with a lighter to smoke. Press **E** to take a puff or **X** to put it out. The quality and strain affect the character's in-game experience.

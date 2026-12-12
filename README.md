@@ -8,6 +8,8 @@ Prices are listed in USD. Follow the package link for the current checkout price
 
 | Resource | Price | Framework | Links |
 |----------|-------|-----------|---------|
+| [Verdant Map](resources/verdant-map/overview.md) | — | Standalone | [Installation](resources/verdant-map/installation.md) · [Lift & Storefront](resources/verdant-map/usage.md) |
+| [GS Verdant](resources/verdant/overview.md) | — | Qbox / QBCore / ESX | [Installation](resources/verdant/installation.md) · [Inventory](resources/verdant/inventory.md) · [Gameplay](resources/verdant/usage.md) |
 | [GS Basketball](resources/basketball/overview.md) | — | Qbox / QBCore / ESX / Standalone | [Installation](resources/basketball/installation.md) · [Inventory](resources/basketball/inventory.md) · [Gameplay](resources/basketball/usage.md) |
 | [Palm Royale](resources/palmroyale/overview.md) | — | Standalone / ox_lib | [Installation](resources/palmroyale/installation.md) · [Venue & Media](resources/palmroyale/usage.md) |
 | [GS Mission Row Police Department](resources/mrpd/overview.md) | — | Standalone | [Installation](resources/mrpd/installation.md) · [Doors](resources/mrpd/doors.md) |
@@ -56,6 +58,9 @@ Prices are listed in USD. Follow the package link for the current checkout price
 - [Discord](https://discord.gg/NbYFkb7QgM)
 
 ## Quick Links
+
+- [Verdant Map Installation](resources/verdant-map/installation.md)
+- [GS Verdant Installation](resources/verdant/installation.md)
 
 - [GS Sole Lab Installation](resources/sole-lab/installation.md)
 

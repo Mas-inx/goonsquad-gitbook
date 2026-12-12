@@ -7,6 +7,24 @@
 
 ## Resources
 
+### Verdant Map
+
+- [Overview](resources/verdant-map/overview.md)
+- [Installation](resources/verdant-map/installation.md)
+- [Configuration](resources/verdant-map/configuration.md)
+- [Lift & Storefront](resources/verdant-map/usage.md)
+- [Troubleshooting](resources/verdant-map/troubleshooting.md)
+
+### GS Verdant
+
+- [Overview](resources/verdant/overview.md)
+- [Installation](resources/verdant/installation.md)
+- [Inventory & Items](resources/verdant/inventory.md)
+- [Configuration](resources/verdant/configuration.md)
+- [Gameplay](resources/verdant/usage.md)
+- [API & Exports](resources/verdant/exports.md)
+- [Troubleshooting](resources/verdant/troubleshooting.md)
+
 ### GS Basketball
 
 - [Overview](resources/basketball/overview.md)
