@@ -1,7 +1,7 @@
 # Installation
 
 1. Install the resource under its original name, `gs-sole-lab`. Keep the complete `stream/`, `web/` and `locales/` folders.
-2. Enable OneSync and use a current FiveM server artifact with Asset Escrow support. If installing the Tebex asset, use a server license key with the asset entitlement.
+2. Enable OneSync. For the escrowed edition, use a server license key with the asset entitlement.
 3. Start your framework, inventory and any optional adapters before Sole Lab. Start `ox_lib` before Sole Lab in every setup.
 
 ```cfg
@@ -10,6 +10,10 @@ ensure gs-sole-lab
 ```
 
 In an integrated setup, also start your framework and inventory in their standard order before `gs-sole-lab`. Start `oxmysql` before Sole Lab if using SQL storage.
+
+## Source Edition
+
+Install the source package as `gs-sole-lab`. Enable OneSync and start ox_lib before it. When switching an existing server to this edition, back up the configuration and player data, replace the resource folder and merge your settings into the new copy. Restore `storage/data.json` if your server uses JSON, or keep the same SQL database and storage settings. The NUI runs from the included editable files. See `LICENSE.txt` for the personal-use terms.
 
 ## Items and images
 

@@ -10,7 +10,7 @@
 | `server/storage.lua` | SQL and JSON persistence |
 | `install/items.lua` | Item definitions for your inventory |
 
-The manifest excludes these nine Lua files from escrow. Language files live in `locales/`.
+The Source Edition excludes every packaged file from Asset Escrow, including the gameplay modules, NUI and streamed assets. The escrowed edition keeps the configuration and integration files listed above editable. Language files live in `locales/`.
 
 ## Server setup
 

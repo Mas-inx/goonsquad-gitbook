@@ -1,6 +1,8 @@
 # GS Verdant
 
-**Version 1.0.0** by **Goonsquad Studios**. Keep the script folder named **gs_verdant**.
+**Version 1.0.1** by **Goonsquad Studios**. Keep the script folder named **gs_verdant**.
+
+The **Source Edition** includes the editable Lua and NUI source, streamed assets and inventory setup files. It uses the Goonsquad Studios Personal Use License. See [Installation](installation.md#source-edition).
 
 Run the Verdant dispensary as a player-operated FiveM business. Staff order supplies and install equipment in the basement, tend plants at live machine screens, process the harvest and stock the storefront. Customers use self-service tablets, then roll and smoke their purchases in-game. Owners manage staff and the business account from the office.
 

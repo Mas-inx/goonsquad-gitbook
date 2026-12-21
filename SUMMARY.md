@@ -7,6 +7,27 @@
 
 ## Resources
 
+### GS AutoTablet
+
+- [Overview](resources/autotablet/overview.md)
+- [Installation](resources/autotablet/installation.md)
+- [Inventory & Items](resources/autotablet/inventory.md)
+- [Configuration](resources/autotablet/configuration.md)
+- [Gameplay](resources/autotablet/usage.md)
+- [Administration](resources/autotablet/administration.md)
+- [API & Exports](resources/autotablet/exports.md)
+- [Troubleshooting](resources/autotablet/troubleshooting.md)
+
+### GS Relationships
+
+- [Overview](resources/relationships/overview.md)
+- [Installation](resources/relationships/installation.md)
+- [Inventory & Items](resources/relationships/inventory.md)
+- [Configuration](resources/relationships/configuration.md)
+- [Gameplay](resources/relationships/usage.md)
+- [API & Exports](resources/relationships/exports.md)
+- [Troubleshooting](resources/relationships/troubleshooting.md)
+
 ### Verdant Map
 
 - [Overview](resources/verdant-map/overview.md)

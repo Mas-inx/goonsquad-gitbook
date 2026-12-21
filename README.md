@@ -8,6 +8,8 @@ Prices are listed in USD. Follow the package link for the current checkout price
 
 | Resource | Price | Framework | Links |
 |----------|-------|-----------|---------|
+| [GS AutoTablet](resources/autotablet/overview.md) | Free | Qbox / QBCore / ESX | [Installation](resources/autotablet/installation.md) · [Inventory](resources/autotablet/inventory.md) · [Gameplay](resources/autotablet/usage.md) |
+| [GS Relationships](resources/relationships/overview.md) | — | Qbox / QBCore / ESX | [Installation](resources/relationships/installation.md) · [Inventory](resources/relationships/inventory.md) · [Gameplay](resources/relationships/usage.md) |
 | [Verdant Map](resources/verdant-map/overview.md) | — | Standalone | [Installation](resources/verdant-map/installation.md) · [Lift & Storefront](resources/verdant-map/usage.md) |
 | [GS Verdant](resources/verdant/overview.md) | — | Qbox / QBCore / ESX | [Installation](resources/verdant/installation.md) · [Inventory](resources/verdant/inventory.md) · [Gameplay](resources/verdant/usage.md) |
 | [GS Basketball](resources/basketball/overview.md) | — | Qbox / QBCore / ESX / Standalone | [Installation](resources/basketball/installation.md) · [Inventory](resources/basketball/inventory.md) · [Gameplay](resources/basketball/usage.md) |
@@ -59,6 +61,8 @@ Prices are listed in USD. Follow the package link for the current checkout price
 
 ## Quick Links
 
+- [GS AutoTablet Installation](resources/autotablet/installation.md)
+- [GS Relationships Installation](resources/relationships/installation.md)
 - [Verdant Map Installation](resources/verdant-map/installation.md)
 - [GS Verdant Installation](resources/verdant/installation.md)
 

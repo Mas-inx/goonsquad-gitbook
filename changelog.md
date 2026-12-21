@@ -2,6 +2,49 @@
 
 All notable changes to Goonsquad Studios resources will be documented here.
 
+## GS AutoTablet 1.0.0
+
+- Added a player vehicle marketplace with listings, saved searches, messages, offers and in-person handovers.
+- Included framework and garage adapters, optional tablet items and photos, and staff moderation.
+- Released free and unescrowed with editable Lua and a prebuilt tablet interface.
+
+See [GS AutoTablet](resources/autotablet/overview.md).
+
+## Verdant Map and GS Verdant 1.0.1 Source Editions
+
+- Added unescrowed packages for the map and business script with editable Lua and interface source.
+- Included the 1.0.1 collision fixes, supply crate relocation and locked-door hints. Both packages ship with the Goonsquad Studios Personal Use License.
+
+See [Verdant Map](resources/verdant-map/installation.md#source-edition) and [GS Verdant](resources/verdant/installation.md#source-edition).
+
+## Sole City 1.0.3 and GS Sole Lab 1.0.0 Source Editions
+
+- Released unescrowed versions of the map and business script under the Goonsquad Studios Personal Use License.
+- Included the editable Lua and interface source, streamed assets and installation files in the respective packages.
+
+See [Sole City](resources/solecity/installation.md#source-edition) and [Sole Lab](resources/sole-lab/installation.md#source-edition).
+
+## Verdant Map 1.0.1
+
+- Removed the collision obstruction at the feature stair half-landing.
+- Removed the barrier in front of the lounge terrace seating and added missing ground collision beside the planters.
+
+See [Updating Verdant Map](resources/verdant-map/installation.md#update-an-existing-server).
+
+## GS Verdant 1.0.1
+
+- Moved the supply crate to the basement receiving bay. Orders already saved on the server are available at the new location once ready.
+- Added localized access hints for locked staff doors. The concealed office panel stays quiet.
+
+See [Updating GS Verdant](resources/verdant/installation.md#update-an-existing-server).
+
+## GS Relationships 1.0.0
+
+- Added the Together menu, paired interactions and a customizable wristband for couples.
+- Included dates, memories, shared canvases, florist gifts, courier orders and courthouse marriage.
+
+See [GS Relationships](resources/relationships/overview.md).
+
 ## Verdant Map 1.0.0
 
 - Released the Morningwood dispensary with a retail floor, mezzanine lounge, production basement and landscaped exterior court.

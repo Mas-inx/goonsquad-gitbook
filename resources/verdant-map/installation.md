@@ -12,7 +12,18 @@ ensure gs-verdant-map
 
 If you also own the [GS Verdant business script](../verdant/installation.md), install its framework, database and inventory requirements and place `ensure gs_verdant` **after** `ensure gs-verdant-map`. The map needs no job, items or database for its own features.
 
-Use the entitled download from the Cfx portal on your server after purchase. Keep the three archetype files, `gtxd.meta` and `verdant_timecycle_mods.xml` together with the streamed files.
+For the escrowed edition, use the entitled download from the Cfx portal. Keep the three archetype files, `gtxd.meta` and `verdant_timecycle_mods.xml` together with the streamed files.
+
+## Source Edition
+
+Install this edition under the same `gs-verdant-map` resource name. When replacing an existing copy, use the update steps below and have players reconnect after restarting the map. If you run the business script, start it after the map. See `LICENSE.txt` for the personal-use terms.
+
+## Update an existing server
+
+1. Back up your local settings and stop `gs-verdant-map`. If you also run the business script, stop `gs_verdant` first.
+2. Replace the complete map folder with the 1.0.1 package. Its updated `stream/verdant_mlo.ybn` fixes the feature stair half-landing. Its updated `stream/col_verdant_ext.ybn` restores collision at the lounge terrace beside the planter seating.
+3. Reapply your settings to the new Lua configs and start the map. Start `gs_verdant` after it if installed.
+4. Have all players reconnect so they load the updated collision. Walk through the feature stair half-landing and the lounge terrace to verify both fixes.
 
 ## Verify the venue
 

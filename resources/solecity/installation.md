@@ -6,6 +6,10 @@
 
 The animated displays run from the bundled pages. Installation requires no framework, SQL import or additional UI build.
 
+## Source Edition
+
+Install the source package as `gs-solecity` and restart the server. If replacing an existing copy, back up your door and display settings first and merge them into the source package. Keep the map's resource name, especially when it shares the block with SWIRLZ. The bundled `LICENSE.txt` lists the personal-use terms.
+
 ## With SWIRLZ
 
 Keep the neighboring map in its original **10store-swirlz** folder. Ensure it before Sole City.

@@ -16,4 +16,4 @@ Check for duplicate registrations in your door-lock resource. If it manages the 
 
 ## Asset entitlement error
 
-Confirm the server is using a license key with access to the asset and the whole downloaded `gs-solecity` folder is installed.
+For the escrowed edition, confirm that the server license key has access to the asset and that the whole `gs-solecity` folder is installed. A Source Edition installation uses its bundled unencrypted files.

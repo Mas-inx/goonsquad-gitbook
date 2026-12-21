@@ -32,6 +32,17 @@ With `Job.Society.enabled`, the script creates `gs_verdant_society` and `gs_verd
 
 Equipment placement, grow and processing state, stock and sales history, supply orders and curtain state are stored in resource KVP. Back up that storage as well as MySQL before migrating the server.
 
+## Source Edition
+
+Install this edition under the same `gs_verdant` resource name. To switch an existing server, follow the update steps below and merge your settings into the supplied configuration. Back up the resource KVP and keep the same database so equipment, stock, orders and society balances carry over. The UI uses the included HTML, CSS and JavaScript directly. See `LICENSE.txt` for the personal-use terms.
+
+## Update an existing server
+
+1. Back up the resource settings, resource KVP and database. Stop `gs_verdant` and replace its folder with the 1.0.1 package. Keep the resource name `gs_verdant` so it uses the existing KVP.
+2. Merge your custom settings into the supplied configs. Keep the new `Supplies.Crate.pos = vec3(12.17, 1.92, -4.5)` when using the default Verdant map layout. Keep `door_locked` and `door_locked_office` in your locale and `hint = false` on the concealed office panel entry.
+3. Update the [Verdant Map](../verdant-map/installation.md#update-an-existing-server) too if you run both resources. Start the map first and have players reconnect after replacing the map.
+4. Collect any paid orders that are ready at the receiving bay. The crate is through the green door at the east end of the basement corridor, by the security desk. Orders stay in the existing KVP until collected.
+
 ## 4. Verify the installation
 
 - Join as a manager and verify access to the basement. Open the staff terminal, buy equipment and place it from inventory in a valid room.

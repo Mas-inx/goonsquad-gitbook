@@ -1,5 +1,7 @@
 # Configuration
 
+The Source Edition excludes every packaged file from Asset Escrow.
+
 | Editable Lua file | Controls |
 |---|---|
 | `lift/config.lua` | Lift floors, access rules, timing, messages, interaction provider and sound |

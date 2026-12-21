@@ -5,6 +5,7 @@
 | The storefront still shows demo props | Start `gs-verdant-map` before `gs_verdant`. Check both names and whether the business script completed startup. |
 | Items fail to grant or won't open a menu | Verify the active inventory in the startup log, merge all 19 item definitions, then restart the inventory followed by Verdant. Test with a usable item such as rolling papers. |
 | Strain and quality data disappear | Confirm your inventory preserves per-item metadata and that Verdant selected the intended adapter. Native ESX inventory uses fallback data. |
+| The terminal says too many supply orders are waiting | Collect the ready orders from the receiving bay through the green door at the east end of the basement corridor. After an upgrade, confirm `Supplies.Crate.pos` uses the 1.0.1 coordinates and that your inventory has room. |
 | Staff cannot open a door or terminal | Verify their `verdant` job and grade against `Job.Permissions`. If an external door controller manages the door, configure permissions there. |
 | The office menu is missing for the Owner | Check `Job.BossMenu.enabled` and the grade's boss flag. With the shipped ESX SQL, grade 3 is named `boss`. |
 | Equipment placement shows a red outline | Use the basement rooms with a Manager or Owner, then check the on-screen reason. Doorways, nearby equipment and required working space all affect placement. |

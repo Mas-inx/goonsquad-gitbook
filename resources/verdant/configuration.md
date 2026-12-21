@@ -1,6 +1,8 @@
 # Configuration
 
-The release keeps `config/*.lua`, the framework, inventory, target and notification adapters in `bridge/`, and the Lua setup snippets in `install/` editable through Asset Escrow.
+The Source Edition excludes every packaged file from Asset Escrow.
+
+The escrowed edition keeps `config/*.lua`, the framework, inventory, target and notification adapters in `bridge/`, and the Lua setup snippets in `install/` editable through Asset Escrow.
 
 | File | Controls |
 |---|---|
@@ -46,6 +48,8 @@ add_ace group.admin verdant.doors.admin allow
 ```
 
 The ACE grants door access only. Production, purchasing and the boss menu keep their own job permissions.
+
+Locked staff doors show a localized hint to nearby players who lack access. Set `hint = false` on an entry to keep it quiet. The concealed office panel has this setting by default. With `Config.Debug` enabled, the client console also logs the door's required job permission.
 
 ## Venue coordinates
 

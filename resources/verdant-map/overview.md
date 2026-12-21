@@ -1,6 +1,8 @@
 # Verdant Map
 
-**Version 1.0.0** by **Goonsquad Studios**. The resource folder is **gs-verdant-map**.
+**Version 1.0.1** by **Goonsquad Studios**. The resource folder is **gs-verdant-map**.
+
+The **Source Edition** includes the editable Lua and display pages, lighting metadata and exported FiveM map assets. It uses the Goonsquad Studios Personal Use License. See [Installation](installation.md#source-edition).
 
 Verdant is a three-level dispensary interior in Morningwood. The retail floor has a bud bar, displays and checkout. The mezzanine has a VIP lounge, bar and booths. The basement has cultivation and processing rooms, an airlock and staff areas. The exterior includes a planted lounge court.
 
