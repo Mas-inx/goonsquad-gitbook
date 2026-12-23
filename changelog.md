@@ -2,6 +2,14 @@
 
 All notable changes to Goonsquad Studios resources will be documented here.
 
+## GS Marriage 1.0.0
+
+- Added proposals, ring tiers, wedding planning, invitations, vows, ceremonies and reception activities.
+- Included wedding outfits, a separate skinned dress pack, marriage certificates, surnames and courthouse divorce.
+- Added optional synchronization with GS Relationships, including existing courthouse marriages.
+
+See [GS Marriage](resources/marriage/overview.md).
+
 ## GS AutoTablet 1.0.0
 
 - Added a player vehicle marketplace with listings, saved searches, messages, offers and in-person handovers.

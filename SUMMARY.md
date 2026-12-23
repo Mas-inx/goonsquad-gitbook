@@ -7,6 +7,17 @@
 
 ## Resources
 
+### GS Marriage
+
+- [Overview](resources/marriage/overview.md)
+- [Installation](resources/marriage/installation.md)
+- [Inventory & Items](resources/marriage/inventory.md)
+- [Configuration](resources/marriage/configuration.md)
+- [Gameplay](resources/marriage/usage.md)
+- [GS Relationships Integration](resources/marriage/integrations.md)
+- [API & Exports](resources/marriage/exports.md)
+- [Troubleshooting](resources/marriage/troubleshooting.md)
+
 ### GS AutoTablet
 
 - [Overview](resources/autotablet/overview.md)
