@@ -7,6 +7,33 @@
 
 ## Resources
 
+### Arm Candy
+
+- [Overview](resources/armcandy/overview.md)
+- [Installation](resources/armcandy/installation.md)
+- [Inventory & Items](resources/armcandy/inventory.md)
+- [Configuration](resources/armcandy/configuration.md)
+- [Gameplay](resources/armcandy/usage.md)
+- [API & Exports](resources/armcandy/exports.md)
+- [Troubleshooting](resources/armcandy/troubleshooting.md)
+
+### Lace Muse
+
+- [Overview](resources/lacemuse/overview.md)
+- [Installation](resources/lacemuse/installation.md)
+- [Inventory & Items](resources/lacemuse/inventory.md)
+- [Configuration](resources/lacemuse/configuration.md)
+- [Gameplay](resources/lacemuse/usage.md)
+- [API & Exports](resources/lacemuse/exports.md)
+- [Troubleshooting](resources/lacemuse/troubleshooting.md)
+
+### Curls & Pearls
+
+- [Overview](resources/curls-and-pearls/overview.md)
+- [Installation](resources/curls-and-pearls/installation.md)
+- [Doors & Curtains](resources/curls-and-pearls/doors.md)
+- [Troubleshooting](resources/curls-and-pearls/troubleshooting.md)
+
 ### GS Marriage
 
 - [Overview](resources/marriage/overview.md)

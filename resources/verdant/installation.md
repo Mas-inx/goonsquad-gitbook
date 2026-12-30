@@ -34,18 +34,20 @@ Equipment placement, grow and processing state, stock and sales history, supply 
 
 ## Source Edition
 
-Install this edition under the same `gs_verdant` resource name. To switch an existing server, follow the update steps below and merge your settings into the supplied configuration. Back up the resource KVP and keep the same database so equipment, stock, orders and society balances carry over. The UI uses the included HTML, CSS and JavaScript directly. See `LICENSE.txt` for the personal-use terms.
+The unescrowed Source Edition was released at 1.0.1. The 1.0.2 update is the standard escrowed edition.
+
+Install the 1.0.1 Source Edition under the same `gs_verdant` resource name. If moving to the 1.0.2 standard package, follow the update steps below and merge your settings into the supplied configuration. Back up the resource KVP and keep the same database so equipment, stock, orders and society balances carry over. The UI uses the included HTML, CSS and JavaScript directly. See `LICENSE.txt` for the personal-use terms.
 
 ## Update an existing server
 
-1. Back up the resource settings, resource KVP and database. Stop `gs_verdant` and replace its folder with the 1.0.1 package. Keep the resource name `gs_verdant` so it uses the existing KVP.
-2. Merge your custom settings into the supplied configs. Keep the new `Supplies.Crate.pos = vec3(12.17, 1.92, -4.5)` when using the default Verdant map layout. Keep `door_locked` and `door_locked_office` in your locale and `hint = false` on the concealed office panel entry.
-3. Update the [Verdant Map](../verdant-map/installation.md#update-an-existing-server) too if you run both resources. Start the map first and have players reconnect after replacing the map.
-4. Collect any paid orders that are ready at the receiving bay. The crate is through the green door at the east end of the basement corridor, by the security desk. Orders stay in the existing KVP until collected.
+1. Back up the script settings, resource KVP and database. Replace `gs_verdant` with the complete 1.0.2 package during a server restart. Keep the resource name so it uses the existing KVP.
+2. Merge custom settings into the new configuration. Start with the 1.0.2 `config/smoking.lua` so you retain `Smoking.Rolling.paper`, `Smoking.Smoke.anims`, `Smoking.Smoke.fx` and the new puff timing. Reapply any custom values to those sections.
+3. Update [Verdant Map](../verdant-map/installation.md#update-an-existing-server) in the same maintenance window. Start the map first, then the business script. Have players reconnect after the server starts.
+4. Check saved equipment, shop stock, the society balance and outstanding orders. The default receiving bay keeps `Supplies.Crate.pos = vec3(12.17, 1.92, -4.5)`. It is through the green door at the east end of the basement corridor.
 
 ## 4. Verify the installation
 
 - Join as a manager and verify access to the basement. Open the staff terminal, buy equipment and place it from inventory in a valid room.
 - Order supplies, collect them from the receiving bay and run a batch through the machines.
 - Stock the shop. Sign in as a customer, buy from a tablet and verify the item, stock and society balance.
-- Test rolling, smoking and office access. Restart the script and check that placements, stock and the society balance persist.
+- Verify the rolling prop, **E** puff animation and visible smoke with two clients. Move or repack a machine and check that it becomes solid after the player steps clear.

@@ -1,6 +1,6 @@
 # Configuration
 
-The Source Edition excludes every packaged file from Asset Escrow.
+The 1.0.1 Source Edition excludes every packaged file from Asset Escrow.
 
 The escrowed edition keeps `config/*.lua`, the framework, inventory, target and notification adapters in `bridge/`, and the Lua setup snippets in `install/` editable through Asset Escrow.
 
@@ -16,7 +16,7 @@ The escrowed edition keeps `config/*.lua`, the framework, inventory, target and 
 | `config/processing.lua` | Drying, optional curing, trimming and packaging recipes and timings |
 | `config/shop.lua` | Products, tabs, grade-based quality pricing, payment methods, shop props and screen ranges |
 | `config/supplies.lua` | Catalog, payment methods, delivery time, crate and order limits |
-| `config/smoking.lua` | Rolling, puffs, HUD behavior and in-game strain effects |
+| `config/smoking.lua` | Rolling props, smoking animations, particle effects, puff timing, HUD behavior and in-game strain effects |
 | `config/access.lua` | Staff door hinges, job permissions and optional admin ACE |
 | `config/curtains.lua` | VIP curtain windows, positions, animation and interaction |
 | `config/locale.lua` | Script notification strings |
@@ -47,7 +47,7 @@ By default, staff doors follow the job permissions. To grant specific admins acc
 add_ace group.admin verdant.doors.admin allow
 ```
 
-The ACE grants door access only. Production, purchasing and the boss menu keep their own job permissions.
+The ACE grants door access only. For additional override groups or accounts, use `Access.AdminAces` or `Access.Owners` in `config/access.lua`. Production, purchasing and the boss menu keep their own job permissions.
 
 Locked staff doors show a localized hint to nearby players who lack access. Set `hint = false` on an entry to keep it quiet. The concealed office panel has this setting by default. With `Config.Debug` enabled, the client console also logs the door's required job permission.
 

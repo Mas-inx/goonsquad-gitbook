@@ -16,17 +16,20 @@ For the escrowed edition, use the entitled download from the Cfx portal. Keep th
 
 ## Source Edition
 
-Install this edition under the same `gs-verdant-map` resource name. When replacing an existing copy, use the update steps below and have players reconnect after restarting the map. If you run the business script, start it after the map. See `LICENSE.txt` for the personal-use terms.
+The unescrowed Source Edition was released at 1.0.1. The 1.0.2 update is the standard escrowed edition.
+
+Install the 1.0.1 Source Edition under the same `gs-verdant-map` resource name. If moving to the 1.0.2 standard package, use the update steps below. If you run the business script, start it after the map. See `LICENSE.txt` for the personal-use terms.
 
 ## Update an existing server
 
-1. Back up your local settings and stop `gs-verdant-map`. If you also run the business script, stop `gs_verdant` first.
-2. Replace the complete map folder with the 1.0.1 package. Its updated `stream/verdant_mlo.ybn` fixes the feature stair half-landing. Its updated `stream/col_verdant_ext.ybn` restores collision at the lounge terrace beside the planter seating.
-3. Reapply your settings to the new Lua configs and start the map. Start `gs_verdant` after it if installed.
-4. Have all players reconnect so they load the updated collision. Walk through the feature stair half-landing and the lounge terrace to verify both fixes.
+1. Back up your local settings and take the server offline for the update.
+2. Replace the complete map folder with the 1.0.2 package. Reapply your settings to the new configuration files. Keep the folder named `gs-verdant-map`.
+3. Check other Morningwood maps for overlapping `sm_lod_slod2_11_10_12_07_09_children.ydd` and `sm_lod_slod3_children.ydd` replacements. Resolve any overlaps before starting the server.
+4. Start the server with the map before the business script, if installed. Have players reconnect to receive the updated collision and distance models.
 
 ## Verify the venue
 
 - Visit Morningwood at `vector3(-1450.754, -397.263, 34.90)`. Walk the retail floor, mezzanine, exterior court and basement stair access.
-- Call the lift from both landings. Take two players on a ride, check both screens and confirm the doors reopen if someone stands in the doorway while they close.
+- Check the green wall and lounge court, basement wall above the grow-room door frames, and both sides of the security airlock. View the building from farther away to check the distance transition.
+- Call the lift from both landings. Ride up in first person, check both screens and confirm the doors reopen when a player stands in the doorway during closing.
 - With the business script installed, verify that only the interactive tablets and terminal remain. Stop and start the script on a test server to check the storefront handoff.

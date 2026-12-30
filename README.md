@@ -8,6 +8,9 @@ Prices are listed in USD. Follow the package link for the current checkout price
 
 | Resource | Price | Framework | Links |
 |----------|-------|-----------|---------|
+| [Arm Candy](resources/armcandy/overview.md) | — | Qbox / QBCore / ESX / Standalone | [Installation](resources/armcandy/installation.md) · [Inventory](resources/armcandy/inventory.md) |
+| [Lace Muse](resources/lacemuse/overview.md) | — | Qbox / QBCore / ESX / Standalone | [Installation](resources/lacemuse/installation.md) · [Inventory](resources/lacemuse/inventory.md) |
+| [Curls & Pearls](resources/curls-and-pearls/overview.md) | — | Standalone | [Installation](resources/curls-and-pearls/installation.md) · [Doors & Curtains](resources/curls-and-pearls/doors.md) |
 | [GS Marriage](resources/marriage/overview.md) | — | Qbox / QBCore / ESX / Standalone | [Installation](resources/marriage/installation.md) · [Inventory](resources/marriage/inventory.md) · [Gameplay](resources/marriage/usage.md) |
 | [GS AutoTablet](resources/autotablet/overview.md) | Free | Qbox / QBCore / ESX | [Installation](resources/autotablet/installation.md) · [Inventory](resources/autotablet/inventory.md) · [Gameplay](resources/autotablet/usage.md) |
 | [GS Relationships](resources/relationships/overview.md) | — | Qbox / QBCore / ESX | [Installation](resources/relationships/installation.md) · [Inventory](resources/relationships/inventory.md) · [Gameplay](resources/relationships/usage.md) |
@@ -62,6 +65,9 @@ Prices are listed in USD. Follow the package link for the current checkout price
 
 ## Quick Links
 
+- [Arm Candy Installation](resources/armcandy/installation.md)
+- [Lace Muse Installation](resources/lacemuse/installation.md)
+- [Curls & Pearls Installation](resources/curls-and-pearls/installation.md)
 - [GS Marriage Installation](resources/marriage/installation.md)
 - [GS AutoTablet Installation](resources/autotablet/installation.md)
 - [GS Relationships Installation](resources/relationships/installation.md)

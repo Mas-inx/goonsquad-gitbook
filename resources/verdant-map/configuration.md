@@ -1,6 +1,6 @@
 # Configuration
 
-The Source Edition excludes every packaged file from Asset Escrow.
+The 1.0.1 Source Edition excludes every packaged file from Asset Escrow.
 
 | Editable Lua file | Controls |
 |---|---|

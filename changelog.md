@@ -2,6 +2,25 @@
 
 All notable changes to Goonsquad Studios resources will be documented here.
 
+## Arm Candy 1.0.0
+
+- Released 12 bag designs, five placeable stations, player and NPC sales, Hype, limited editions and runway shows.
+
+See [Arm Candy](resources/armcandy/overview.md).
+
+## Lace Muse 1.0.0
+
+- Released 21 wig designs, four placeable stations, fitting and reveal scenes, appointments, regulars and custom orders.
+
+See [Lace Muse](resources/lacemuse/overview.md).
+
+## Curls & Pearls 1.0.0
+
+- Released the Hawick boutique with a showroom, styling bar, fitting lounge, six fitted booths and customer parking.
+- Included hinged storefront and staff doors, proximity curtains, interior lighting and an animated handbag display.
+
+See [Curls & Pearls](resources/curls-and-pearls/overview.md).
+
 ## GS Marriage 1.0.0
 
 - Added proposals, ring tiers, wedding planning, invitations, vows, ceremonies and reception activities.
@@ -17,6 +36,14 @@ See [GS Marriage](resources/marriage/overview.md).
 - Released free and unescrowed with editable Lua and a prebuilt tablet interface.
 
 See [GS AutoTablet](resources/autotablet/overview.md).
+
+## Verdant Map and GS Verdant 1.0.2
+
+- The map replaces the original storefront at medium and long distances, repairs collision around the green wall and basement door frames, and clears three obstructions in the airlock.
+- Fixed first-person lift rendering on the approach to the mezzanine and reduced daytime rendering work.
+- The business script adds a held paper and joint during rolling, a new drag animation and smoke visible to nearby players. Placed equipment becomes solid after players step clear.
+
+See [Updating Verdant Map](resources/verdant-map/installation.md#update-an-existing-server) and [Updating GS Verdant](resources/verdant/installation.md#update-an-existing-server).
 
 ## Verdant Map and GS Verdant 1.0.1 Source Editions
 

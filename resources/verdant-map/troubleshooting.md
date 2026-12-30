@@ -3,7 +3,8 @@
 | Symptom | Check |
 |---|---|
 | The old storefront or props overlap Verdant | Check for another resource replacing the Morningwood block. Verdant hides the base-game props on the site, while another map may load its own placements. |
-| An invisible wall still blocks the half-landing or terrace | Check that both 1.0.1 collision files are present, then restart the map and reconnect. Check for overlapping map resources if the obstruction persists. |
+| The old storefront appears at a distance | Check for overlapping replacements of `sm_lod_slod2_11_10_12_07_09_children.ydd` or `sm_lod_slod3_children.ydd`. Keep the full 1.0.2 map resource. |
+| Invisible collision blocks the airlock, landing or terrace | Check that `verdant_mlo.ybn` and `col_verdant_ext.ybn` are from the 1.0.2 package, then restart the server and reconnect. Check any overlapping maps if the obstruction persists. |
 | The building loads without some textures or lighting | Keep the complete `stream/` directory, the texture parent file and timecycle data. Confirm you are on a supported Legacy build. |
 | The lift has no prompt | Confirm `LiftConfig.Target` matches the provider you started, or use `'none'` for built-in E/G prompts. |
 | The lift will not take a player to a floor | Check their job and grade against the floor rule in `lift/config.lua`. The basement is reached using the stairs. |

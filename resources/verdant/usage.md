@@ -4,7 +4,7 @@
 
 1. Open **Supplies** on the staff terminal behind the counter. Order consumables and collect ready orders from the receiving bay. Go through the green door at the east end of the basement corridor and look for the crate between the foot of the stair and the security desk. Managers can pay from the business account when that method is enabled.
 2. Buy equipment on the terminal. The basement starts empty by default. Use an equipment item in a valid basement room, rotate with the mouse wheel or **Q/E** and toggle snapping with **G**. Left-click to place. Right-click, **Backspace** or **Esc** cancels.
-3. Interact with a machine to open its live screen. The same interaction menu lets managers move equipment or pack an empty machine back into inventory.
+3. Interact with a machine to open its live screen. The same interaction menu lets managers move equipment or pack an empty machine back into inventory. Placed and moved equipment becomes solid once the player steps clear.
 
 ## Produce and sell
 
@@ -22,4 +22,4 @@ The office boss menu handles staff, hiring offers, grades and business finances.
 
 ## Roll and smoke
 
-Use rolling papers with a filter and a pouch. You need a grinder by default. Follow the on-screen rolling steps. Use a joint or pre-roll with a lighter to smoke. Press **E** to take a puff or **X** to put it out. The quality and strain affect the character's in-game experience.
+Use rolling papers with a filter and a pouch. You need a grinder by default. The character holds the paper during the rolling steps, then holds the finished joint. Use a joint or pre-roll with a lighter to smoke. Press **E** to take a drag or **X** to put it out. The character holds the joint between drags, and nearby players can see the lit tip and exhaled smoke. The quality and strain affect the character's in-game experience.
